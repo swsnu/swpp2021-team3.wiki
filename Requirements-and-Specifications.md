@@ -161,25 +161,21 @@
 
 **Scenario** 
 > 1. The user accesses the web page by entering the address.
->
 > 2. The user can look over the features of the service.
->
 > 3. The user can check some useful information about the service at the bottom of the page.	
->
-> * Frequently reported users
-> * Statistics of the troll report history
-> 		* The number of reports (today / total)
-> 		* The number of troll prevention cases (today / total)
-> * The information of the League of Legends
-> 		* Official information about the game (Official Blog, Youtube, etc.)
-> 		* Relative links to the information (Youtube, etc.)
+> 	* Frequently reported users
+> 	* Statistics of the troll report history
+>     		* The number of reports (today / total)
+>     		* The number of troll prevention cases (today / total)
+> 	* The information of the League of Legends
+>     		* Official information about the game (Official Blog, Youtube, etc.)
+>     		* Relative links to the information (Youtube, etc.)
 
 **Exceptions** 
 > * If the user enters the address incorrectly, the user is directed to HTTPS error page.
 
 **Acceptance Test**
 > * When the user enters the address, the user is directed to the main page.
-> 
 > * On the main page, all the information appears without any error.
 
 **[5-2. Search at the  Main Page]**
@@ -223,7 +219,7 @@
 > 2. User clicks the  `Login` button on the main page
 
 **Exceptions** 
-> 
+> -
 
 **Acceptance Test**
 > * When the user clicks the  `Login` button, the user will be redirected to the Login page.
@@ -247,6 +243,8 @@
 
 **Acceptance Test**
 > * When the user clicks the `Report`  button, the user will be directed to the Report page.
+
+***
 
 User Story 6
 
@@ -279,3 +277,32 @@ User Story 6
 
 **Acceptance Test**
 > * When the user enters the name of the summoner, the user can view the sound information of the summoner.
+
+***
+
+### User Story 7
+
+**Feature:** Multi-search result
+
+**Actors:** Users who want to get the information of the teammates
+
+**Precondition:** The user knows the names of his/her teammates
+
+**Trigger:** The user selects `multi search`, enters the names of the teammate summoners, and clicks the `search` button / hits the enter key
+
+**Scenario** 
+> 1. The user selects `multi search` at the toggle bar,  enters the names of the teammate summoners at the search box, and clicks the `search` button, or hits the enter key.
+> 2. The user can look over the information of the summoners.
+> 	* Tier
+> 	* Manner Tier / Point
+> 	* The number of reports
+> 	* User capabilities summary
+> 	* User game records
+> 	* `Detail` button
+> 3. The user can multi-search again on this page.
+
+**Exceptions** 
+> * If the user enters a text containing the name of the summoner who does not exist, the user gets the error message, /Summoner does not exist./
+
+**Acceptance Test**
+> * When the user enters the names of the summoners, the user can view the sound information of all the summoners.
