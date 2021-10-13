@@ -145,10 +145,9 @@
 **Acceptance Test**
 > * When the user clicks `My Summoner` button, it redirects to user's Single Search Result page.
 
-# User Story
 ### User Story 5 : Search Page (Main)
 
-** [5-1. Access Main Page] **
+**[5-1. Access Main Page]**
 
 **Feature:** Access to the main features of the service
 
@@ -176,7 +175,7 @@
 > * When the user enters the address, the user is directed to the main page.
 > * At the main page, all the information appears without any error.
 
-** [5-2. Search at the  Main Page] **
+**[5-2. Search at the  Main Page]**
 
 **Feature:** Single-search / Multi-search at the main page
 
@@ -202,7 +201,7 @@
 **Acceptance Test**
 > * When the user set the toggle bar, enters the names of summoners, and clicks the `search`  button or hits the enter key, the user will get search result.
 
-** [5-3. Access to the Login function at the main page] **
+**[5-3. Access to the Login function at the main page]**
 
 **Feature:** Access to the login feature
 
@@ -222,7 +221,7 @@
 **Acceptance Test**
 > * When the user clicks the  `Login` button, the user will be redirected to the Login page.
 
-** [5-4. Access to the report feature at the main page] **
+**[5-4. Access to the report feature at the main page]**
 
 **Feature:** Access to the report feature
 
