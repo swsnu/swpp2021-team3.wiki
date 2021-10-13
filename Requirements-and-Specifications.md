@@ -145,35 +145,36 @@
 **Acceptance Test**
 > * When the user clicks `My Summoner` button, it redirects to user's Single Search Result page.
 
-### User Story 5 : Search Page (Main)
+### User Story 5: Search Page (Main)
 
 **[5-1. Access Main Page]**
 
 **Feature:** Access to the main features of the service
 
-**Actors:** Users who access to the web service
+**Actors:** Users who access the web service
 
 **Precondition:** -
 
 **Trigger:** The user enters the address of the service.
 
 **Scenario** 
-> 1. User accesses the web page by entering the address.
-> 2. User can look over the features of the service.
-> 3. User can check some useful information about the service at the bottom of the page.	a. Frequently reported users
-> 	b. Statistics of the troll report history
+> 1. The user accesses the web page by entering the address.
+> 2. The user can look over the features of the service.
+> 3. The user can check some useful information about the service at the bottom of the page.	
+>       * Frequently reported users
+> 	* Statistics of the troll report history
 > 		* The number of reports (today / total)
 > 		* The number of troll prevention cases (today / total)
-> 	c. The information of the League of Legends
+> 	* The information of the League of Legends
 > 		* Official information about the game (Official Blog, Youtube, etc.)
 > 		* Relative links to the information (Youtube, etc.)
 
 **Exceptions** 
-> * If User enters address incorrectly, the user is directed to Https error page.
+> * If the user enters the address incorrectly, the user is directed to HTTPS error page.
 
 **Acceptance Test**
 > * When the user enters the address, the user is directed to the main page.
-> * At the main page, all the information appears without any error.
+> * On the main page, all the information appears without any error.
 
 **[5-2. Search at the  Main Page]**
 
@@ -181,42 +182,42 @@
 
 **Actors:** Users who want to use **search** service
 
-**Precondition:** User knows the names of the summoners that the user want to search
+**Precondition:** The user knows the names of the summoners that the user wants to search
 
-**Trigger:** The user enters the names of summoners and click the `Search`  button.
+**Trigger:** The user enters the names of summoners and clicks the `Search`  button.
 
 **Scenario** 
-> 1. User accesses the web page by entering the address.
-> 2. User clicks the toggle bar to select between single-search and multi-search.
-> 3. User enters the names of the summoners at the input field.
-> 	a. A name for single-search
-> 	b. A text containing the names of teammates for multi-search
-> 4. User clicks the `Search`  button or hits the Enter key to get the result.
+> 1. The user accesses the web page by entering the address.
+> 2. The user clicks the toggle bar to select between single-search and multi-search.
+> 3. The user enters the names of the summoners in the input field.
+> 	* A name for single-search
+> 	* A text containing the names of teammates for multi-search
+> 4. The user clicks the `Search`  button or hits the Enter key to get the result.
 
 **Exceptions** 
-> * If User enters a name of a summoner who does not exist, the user gets an error message, /such summoner does not exist/.
-> * If User enters an imperfect text for multi-search, the user gets an error message, /Please enter the whole text for multi-search/.
-> * If User incorrectly sets the toggle bar, the user gets an error message, /Please set the toggle bar correctly/.
+> * If the user enters a name of a summoner who does not exist, the user gets an error message, /such summoner does not exist/.
+> * If the user enters an imperfect text for multi-search, the user gets an error message, /Please enter the whole text for multi-search/.
+> * If the user incorrectly sets the toggle bar, the user gets an error message, /Please set the toggle bar correctly/.
 
 **Acceptance Test**
-> * When the user set the toggle bar, enters the names of summoners, and clicks the `search`  button or hits the enter key, the user will get search result.
+> * When the user sets the toggle bar, enters the names of summoners, and clicks the `search`  button or hits the enter key, the user will get the search results.
 
 **[5-3. Access to the Login function at the main page]**
 
 **Feature:** Access to the login feature
 
-**Actors:** Users who want to login
+**Actors:** Users who want to log in
 
-**Precondition:** -
+**Precondition:** The user has an account of the service
 
-**Trigger:** The user clicks the `Login` button in the main page
+**Trigger:** The user clicks the `Login` button on the main page
 
 **Scenario** 
-> 1. User accesses the web page by entering the address.
-> 2. User clicks the  `Login` button in the main page
+> 1. The user accesses the web page by entering the address.
+> 2. User clicks the  `Login` button on the main page
 
 **Exceptions** 
-> -
+> 
 
 **Acceptance Test**
 > * When the user clicks the  `Login` button, the user will be redirected to the Login page.
@@ -227,17 +228,45 @@
 
 **Actors:** Users who want to report a troll
 
-**Precondition:** User has already created an account before.
+**Precondition:** The user has already created an account before.
 
-**Trigger:** The user clicks the `Report`  button at the main page.
+**Trigger:** The user clicks the `Report`  button on the main page.
 
 **Scenario** 
-> 1. User accesses the web page by entering the address.
-> 2. User clicks the `Report`  button at the main page.
+> 1. The user accesses the web page by entering the address.
+> 2. The user clicks the `Report`  button on the main page.
 
 **Exceptions** 
-> * If User is not logged in, the user will be redirected to the Login page.
+> * If the user is not logged in, the user will be redirected to the Login page.
 
 **Acceptance Test**
 > * When the user clicks the `Report`  button, the user will be directed to the Report page.
 
+User Story 6
+
+**Feature:** Single search result
+
+**Actors:** Users who want to get the information of a summoner
+
+**Precondition:** The user knows the names of a summoner that the user wants to search
+
+**Trigger:** 
+* The user selects `single search`, enters a name of the summoner, and clicks the `search` button / hits the enter key
+* The user clicks a username at the multi-search result page
+
+**Scenario** 
+> 1-1. The user selects `single search` at the toggle bar,  enters the name of a summoner at the search box, and clicks the `search` button, or hits the enter key.
+> 1-2. The user clicks the name of the summoner at the list of multi-search search results.
+> 2. The user can look over the information of the summoner.
+> 	* Tier
+> 	* Manner Tier / Point
+> 	* The number of reports
+> 	* User capabilities summary
+> 	* User game records
+> 3. The user can single-search again at this page.
+
+**Exceptions** 
+> * If the user enters the name of the summoner who does not exist, the user gets the error message, /Summoner does not exist./
+
+**Acceptance Test**
+> * When the user enters the name of the summoner, the user can view the sound information of the summoner.
