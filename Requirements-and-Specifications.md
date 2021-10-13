@@ -246,7 +246,7 @@
 
 ***
 
-User Story 6
+### User Story 6
 
 **Feature:** Single search result
 
