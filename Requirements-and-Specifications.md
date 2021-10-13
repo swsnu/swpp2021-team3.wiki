@@ -163,13 +163,13 @@
 > 1. The user accesses the web page by entering the address.
 > 2. The user can look over the features of the service.
 > 3. The user can check some useful information about the service at the bottom of the page.	
-> 	* Frequently reported users
-> 	* Statistics of the troll report history
->     		* The number of reports (today / total)
->     		* The number of troll prevention cases (today / total)
-> 	* The information of the League of Legends
->     		* Official information about the game (Official Blog, Youtube, etc.)
->     		* Relative links to the information (Youtube, etc.)
+> > * Frequently reported users
+> > * Statistics of the troll report history
+> > > * The number of reports (today / total)
+> > > * The number of troll prevention cases (today / total)
+> > * The information of the League of Legends
+> > > * Official information about the game (Official Blog, Youtube, etc.)
+> > > * Relative links to the information (Youtube, etc.)
 
 **Exceptions** 
 > * If the user enters the address incorrectly, the user is directed to HTTPS error page.
