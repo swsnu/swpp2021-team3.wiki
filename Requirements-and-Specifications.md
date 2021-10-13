@@ -145,6 +145,8 @@
 **Acceptance Test**
 > * When the user clicks `My Summoner` button, it redirects to user's Single Search Result page.
 
+***
+
 ### User Story 5: Search Page (Main)
 
 **[5-1. Access Main Page]**
@@ -159,13 +161,16 @@
 
 **Scenario** 
 > 1. The user accesses the web page by entering the address.
+>
 > 2. The user can look over the features of the service.
+>
 > 3. The user can check some useful information about the service at the bottom of the page.	
->       * Frequently reported users
-> 	* Statistics of the troll report history
+>
+> * Frequently reported users
+> * Statistics of the troll report history
 > 		* The number of reports (today / total)
 > 		* The number of troll prevention cases (today / total)
-> 	* The information of the League of Legends
+> * The information of the League of Legends
 > 		* Official information about the game (Official Blog, Youtube, etc.)
 > 		* Relative links to the information (Youtube, etc.)
 
@@ -174,6 +179,7 @@
 
 **Acceptance Test**
 > * When the user enters the address, the user is directed to the main page.
+> 
 > * On the main page, all the information appears without any error.
 
 **[5-2. Search at the  Main Page]**
@@ -256,13 +262,16 @@ User Story 6
 
 **Scenario** 
 > 1-1. The user selects `single search` at the toggle bar,  enters the name of a summoner at the search box, and clicks the `search` button, or hits the enter key.
+> 
 > 1-2. The user clicks the name of the summoner at the list of multi-search search results.
+> 
 > 2. The user can look over the information of the summoner.
 > 	* Tier
 > 	* Manner Tier / Point
 > 	* The number of reports
 > 	* User capabilities summary
 > 	* User game records
+> 
 > 3. The user can single-search again at this page.
 
 **Exceptions** 
