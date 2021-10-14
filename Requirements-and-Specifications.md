@@ -3,10 +3,44 @@
 ## Document Revision History
 
 ## Project Abstract
+Troll Detector is a search and reporting platform of ill-mannered game players. 
+
+// LoL 게임이 어떤식으로 매칭되며 왜 트롤을 만날 수 밖에 없는지?
+Globally <League of Legend>(i.e. LOL), one of the multiplayer online battle games, is still popular. In LOL, users split into two teams and destroy the opposite team’s base to win. When a user participates in a match, the LoL system automatically allocates teams. Players have no choice but to team up with strangers, there is always a possibility of forming a team with trolls. Trolls, who post inflammatory and digressive messages or disturb gaming intentionally, not only lead the team to defeat, but also ruin all other team users’ in-game experience badly. To defeat the enemy, all five players should cooperate with each other by taking different champions and roles. Therefore it is very important to find out if there are any trolls, who are not cooperative, in the same team before the game. 
+
+// 현재 LoL 게임 유저들이 트롤을 피하기 위해 사용하는 방법이 충분치 못한 이유 - 게임 로그 데이터만 있어서 판단을 내리는데 중요한 매너에 대한 내용이 없음. + 우리 설문조사 결과로 백업하기? 
+Nowadays, most of the LoL users search their team members on the game log search site like op.gg, fow.kr, while they are waiting for the match to start. These search engines offer statistical data such as continuous winning rate, main champions and main roles, which might be useful sources for user to assume whether teammates are trolls or not. However, Information from these sites are insufficient to figure out troll teammates. Since the sites only contain game logs returned by Riot’s api, they cannot offer any direct factors to judge trolls, such as using violent words, intentionally ruining the game or fleeing the game. 
+
+// 현재 리포팅이 만족감을 주지 못하고 있음.
+Moreover, the current report system on LoL cannot satisfy users at all. Report on trolls frequently ignored and punishment on reported users are not enough. 
+
+
+// TD는 리포팅과 서치엔진으로 구성
+Troll Detector can solve current situations by authentication-based reporting and user report-based Troll search engine. 
+
+// TD의 리포팅에 대한 설명 + 좋은 리포팅에 대한 설명 추가?
+Upon successful sign in, user will be able to report troll teammates. User can only write comments on team members who actually played recently in the same team. By authentication process, comparing to the user's match history of data from Riot api, Troll Detector could prevent intentional abuse and improve reliability of the Troll search result. If authenticated, user can grade teammate’s ‘Manner Point’(i.e. MP) and choose tags that could describe the manner of the teammate. Player with the inappropriate manner could receive lower MP with related tags such as #Cursing #Throwing. If there is more to report, users can write down the optional text field in their real words like “This player cursed my parents with extremely bad words.” This MP and tags data will be shown as the search result and act as a direct source to determine whether the searched player is a troll or not.
+
+// TD의 서치엔진에 대한 설명 + 추가해야할 부분 있는지?
+Without logging in, any person can use a search engine freely. Troll Detector offers two search modes - Single search and Multi Search. In most cases, LoL players can use our search engine while they meet new team members in game. Multi Search mode will display the search result of all five team members with proper parsing process on a copy-and-pasted game entry message, while single search only shows the result matched with input summoner ID. Similar to other search engines, we will display searched player’s game history data related to assumption of trolls, but in a better visualization way. Unlike other conventional searches, our results also contain MP and tags, which could directly backup user’s decision on troll teammates. By searching teammates on our search engine, users can make a proper decision whether to play a match with current teammates or try to meet other teammates.   
+    
+//OCR?
+
+// 결론 
+Overall, LoL players could avoid trolls by using a search engine on Troll Detector and could report trolls who present them the uncomfortable game experience. By collecting user reports based on the authentication process we can provide qualitative data in the form of MP and tags. Combination of quantitative player’s history game log with other players comments, our user can overcome previous limitations of current trolling prevention actions by our service. Furthermore, once this service is well established a cleaner game culture can be created.  
+
 
 ## Customer
+-Any LOL players who are curious whether they have trolls as their teammates
+-Any LOL players who have suffered from trolls and want to report trolls
+-Any LOL players who have witnessed trolls and want to report trolls
+-Any LOL players want to examine their own report history for self-check
+
 
 ## Competitive Landsacpe
+
+
+
 
 ## User Interface Requirements
 
@@ -306,3 +340,31 @@
 
 **Acceptance Test**
 > * When the user enters the names of the summoners, the user can view the sound information of all the summoners.
+
+### User Story 8
+Feature: Report
+
+Actores: Those who want to report teammates as a troll? (좋은 평가 남기기도 하는지?)
+
+Precondition: User should be logged in with his/her own account before. After logging in, the user is currently in the search page.
+
+Trigger: User clicks on [Report] Button.
+
+Scenario: 
+Clicking on [Report] button, Not logged in users redirect to <Log in> page.
+Clicking on [Report] button, Logged in users redirect to <Report> page. 
+User types summonerID who want to report as trolls.
+While typing summonerID, the user can choose one of the auto-complete summonerID dropdowns or typing all the summoner name by himself/herself.
+*Auto-complete summonerID dropdown is based on the Riot api call of the user’s recent 10 matches.
+If the user chooses summonerID among one of the dropdowns then [Authentication] button status changes to authenticated and being disabled.
+If the user types summonerID without auto-complete then the user should click on [Authentication] button before further reporting.
+*Without authentication, the user cannot write down any downside text field.
+By clicking the [Authentication] Button, call the authentication process. 
+*Call Riot api with the user's summoner name, get a recent 100 match record and extract teammates the user actually play with. Then compare it with user typed summonerID, if it exists then authentication button status turn into authenticated. If not post alert message.
+After authentication, the user can grade MP of summoner. : range?
+After grading user can multi select tags that describe attitude of summonerID with toggle buttons.
+After then user can write down text field for further comment(optional).
+User clicks on [report] button, then all information send to server database.
+
+Exceptions:
+Acceptance Test:
