@@ -45,6 +45,17 @@ Overall, LoL players could avoid trolls by using a search engine on Troll Detect
 ## User Interface Requirements
 
 ## User Story
+|No.|Feature|Sprint No.|
+|:---:|:---:|:---:|
+|1|Sign up|3|
+|2|Login|3|
+|3|Find User Info|3|
+|4|My Page|5|
+|5|Main Page|5|
+|6|Single-Search|3|
+|7|Multi-Search|4|
+|8|Reporting|4|
+
 ### User Story 1
 
 **Feature:** Sign Up
