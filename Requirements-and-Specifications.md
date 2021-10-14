@@ -19,6 +19,22 @@ Without logging in, any person can use a search engine freely. Troll Detector of
    
 Overall, LoL players could avoid trolls by using a search engine on Troll Detector and could report trolls who present them the uncomfortable game experience. By collecting user reports based on the authentication process we can provide qualitative data in the form of MP and tags. Combination of quantitative player’s history game log with other players comments, our user can overcome previous limitations of current trolling prevention actions by our service. Furthermore, once this service is well established a cleaner game culture can be created.  
 
+### Key Terms
+|En|Ko|Description|
+|:---:|:---:|:---|
+|summoner|소환사|Real League of Legends user who plays the game.|
+|champion|챔피언|Game characters played by summoners.|
+|position|포지션|5 parts of each team. Each position takes charge of each part of the map. There are Top Laner, Jungler, Mid Laner, Bot Laner, and Support.|
+|tier|티어|The hierarchy of the score of the summoner that fluctuates with each victory/defeat.|
+|queue|큐|Waiting until 10 summoners for each position with the similar tier gather.|
+|single-search|단일 검색|Search for the information of one summoner.|
+|multi-search|멀티 검색|Search for the information of the 4 summoners who become on the same team.|
+|match|매치||
+|troll|트롤||
+|reporting|신고||
+|MP|매너 포인트||
+|tags|태그||
+|match log|매치 기록||
 
 ## Customer
 * Any LOL players who are curious whether they have trolls as their teammates
