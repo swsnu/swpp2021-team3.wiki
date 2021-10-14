@@ -40,6 +40,7 @@ There are some key terms used in LoL and our service.
 |MP|매너 포인트|The points indicating summoner's manner. It fluctuates with reports and manner points that the summoner receives.|
 |tags|태그|Keywords that identify each troll's ill-mannered action.|
 |match log|매치 기록|The logs of the history of a summoner's recent matches|
+|authentication|인증|Matching process whether user reported summoner actually played game with user in the same team.|
 
 ## Customer
 * Any LOL players who are curious whether they have trolls as their teammates
@@ -49,9 +50,18 @@ There are some key terms used in LoL and our service.
 
 
 ## Competitive Landsacpe
+| |Search results of summoner's game log|MultiSearch|Report trolls|Authentication|Search result of trolls|well-visualized of search data|one-to-one matching summonerID and user|Ad-free| 
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+|op.gg|O|O|X|X|X|X|X|X|
+|poro.gg|O|O|X|X|X|△|X|X|
+|fow.kr|O|O|X|X|X|△|X|X|
+|uemy.cc|O|O|O|△|O|△|X|X|
+|TrollDetector|O|O|O|O|O|O|O|O|
 
-
-
+Three Major Strengths of Troll Detector:
+(1) Authentication-based reporting
+(2) User-report-based search engine
+(3) User-friendly Interface 
 
 ## User Interface Requirements
 
@@ -371,25 +381,24 @@ There are some key terms used in LoL and our service.
 ### User Story 8
 **Feature:** Report
 
-**Actores:** Those who want to report teammates as a troll? (좋은 평가 남기기도 하는지?)
+**Actores:** Those who want to report teammates as a troll
 
 **Precondition:** User should be logged in with his/her own account before. After logging in, the user is currently on the search page.
 
-**Trigger:** User clicks on [Report] Button.
+**Trigger:** User clicks on `Report` Button.
 
 **Scenario:** 
-> 1. Clicking on [Report] button, Not logged in users redirect to <Log in> page.
-> 2. Clicking on [Report] button, Logged in users redirect to <Report> page. 
+> 1. Clicking on `Report` button, Not logged in users redirect to <Log in> page.
+> 2. Clicking on `Report` button, Logged in users redirect to <Report> page. 
 > 3. User types summonerID who want to report as trolls.
 > While typing summonerID, the user can choose one of the auto-complete summonerID dropdowns or typing all the summoner name by himself/herself.
-> *Auto-complete summonerID dropdown is based on the Riot api call of the user’s recent 10 matches.
-> 4. If the user chooses summonerID among one of the dropdowns then [Authentication] button status changes to authenticated and being disabled.
-> 5. If the user types summonerID without auto-complete then the user should click on [Authentication] button before further reporting.
-> 7. By clicking the [Authentication] Button, call the authentication process. 
+> 4. If the user chooses summonerID among one of the dropdowns then `Authentication` button status changes to authenticated and being disabled.
+> 5. If the user types summonerID without auto-complete then the user should click on `Authentication` button before further reporting.
+> 7. By clicking the `Authentication` Button, call the authentication process. 
 > 8. After authentication, the user can grade MP of summoner. 
 > 9. After grading user can multi select tags that describe attitude of summonerID with toggle buttons.
 > 10. After then user can write down text field for further comment(optional).
-> 11. User clicks on [report] button, then all information send to server database.
+> 11. User clicks on `Report` button, then all information send to server database.
 
 **Exceptions** 
 > * If the user enters a name of a summoner whose name does not match to recently matching teammates, the user gets an error message, _authentication failed._
