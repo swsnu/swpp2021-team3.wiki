@@ -1,6 +1,9 @@
 # Team 3
 
 ## Document Revision History
+```
+2021-10-16 [v1.0] initial version
+```
 
 ## Backgrounds
 Globally <League of Legend>(i.e. LOL), one of the multiplayer online battle games, is still popular. In LOL, users split into two teams and destroy the opposite team’s base to win. When a user participates in a match, the LoL system automatically allocates teams. Players have no choice but to team up with strangers, there is always a possibility of forming a team with trolls. Trolls, who post inflammatory and digressive messages or disturb gaming intentionally, not only lead the team to defeat, but also ruin all other team users’ in-game experience badly. To defeat the enemy, all five players should cooperate with each other by taking different champions and roles. Therefore it is very important to find out if there are any trolls, who are not cooperative, in the same team before the game. 
@@ -19,7 +22,7 @@ Without logging in, any person can use a search engine freely. Troll Detector of
    
 Overall, LoL players could avoid trolls by using a search engine on Troll Detector and could report trolls who present them the uncomfortable game experience. By collecting user reports based on the authentication process we can provide qualitative data in the form of MP and tags. Combination of quantitative player’s history game log with other players comments, our user can overcome previous limitations of current trolling prevention actions by our service. Furthermore, once this service is well established a cleaner game culture can be created.  
 
-### Key Terms
+## Key Terms
 There are some key terms used in LoL and our service.
 |En|Ko|Description|
 |:---:|:---:|:---|
