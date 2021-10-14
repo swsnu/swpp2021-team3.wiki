@@ -239,9 +239,9 @@ Overall, LoL players could avoid trolls by using a search engine on Troll Detect
 > 4. The user clicks the `Search`  button or hits the Enter key to get the result.
 
 **Exceptions** 
-> * If the user enters a name of a summoner who does not exist, the user gets an error message, /such summoner does not exist/.
-> * If the user enters an imperfect text for multi-search, the user gets an error message, /Please enter the whole text for multi-search/.
-> * If the user incorrectly sets the toggle bar, the user gets an error message, /Please set the toggle bar correctly/.
+> * If the user enters a name of a summoner who does not exist, the user gets an error message, _such summoner does not exist._
+> * If the user enters an imperfect text for multi-search, the user gets an error message, _Please enter the whole text for multi-search._
+> * If the user incorrectly sets the toggle bar, the user gets an error message, _Please set the toggle bar correctly._
 
 **Acceptance Test**
 > * When the user sets the toggle bar, enters the names of summoners, and clicks the `search`  button or hits the enter key, the user will get the search results.
