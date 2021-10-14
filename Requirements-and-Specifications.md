@@ -201,9 +201,6 @@ Overall, LoL players could avoid trolls by using a search engine on Troll Detect
 > > * Statistics of the troll report history
 > > > * The number of reports (today / total)
 > > > * The number of troll prevention cases (today / total)
-> > * The information of the League of Legends
-> > > * Official information about the game (Official Blog, Youtube, etc.)
-> > > * Relative links to the information (Youtube, etc.)
 
 **Exceptions** 
 > * If the user enters the address incorrectly, the user is directed to HTTPS error page.
