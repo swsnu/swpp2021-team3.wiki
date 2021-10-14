@@ -20,6 +20,7 @@ Without logging in, any person can use a search engine freely. Troll Detector of
 Overall, LoL players could avoid trolls by using a search engine on Troll Detector and could report trolls who present them the uncomfortable game experience. By collecting user reports based on the authentication process we can provide qualitative data in the form of MP and tags. Combination of quantitative player’s history game log with other players comments, our user can overcome previous limitations of current trolling prevention actions by our service. Furthermore, once this service is well established a cleaner game culture can be created.  
 
 ### Key Terms
+There are some key terms used in LoL and our service.
 |En|Ko|Description|
 |:---:|:---:|:---|
 |summoner|소환사|Real League of Legends user who plays the game.|
@@ -30,10 +31,10 @@ Overall, LoL players could avoid trolls by using a search engine on Troll Detect
 |single-search|단일검색|Search for the information of one summoner.|
 |multi-search|멀티검색|Search for the information of the 4 summoners who become on the same team.|
 |match|매치|Becoming a team with other summoners|
-|troll|트롤|A summoner building a champion differently, using a champion in a different role or playing a champion well enough to the point that﻿ it's extremely frustrating. Or a summoner using bad words or having a bad attitude during the game.|
+|troll|트롤|Ill-mannered game player who post inflammatory and digressive messages or disturb gaming intentionally|
 |report|신고|Report a troll summoner with valid reasons.|
-|MP|매너 포인트|The points fluctuating with the number of reports that a summoner receives.|
-|tags|태그|Keywords that identify each troll action.|
+|MP|매너 포인트|The points indicating summoner's manner. It fluctuates with reports and manner points that the summoner receives.|
+|tags|태그|Keywords that identify each troll's ill-mannered action.|
 |match log|매치 기록|The logs of the history of a summoner's recent matches|
 
 ## Customer
