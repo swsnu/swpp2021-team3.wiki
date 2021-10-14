@@ -6,7 +6,7 @@
 ```
 
 ## Backgrounds
-Globally <League of Legend>(i.e. LOL), one of the multiplayer online battle games, is still popular. In LOL, users split into two teams and destroy the opposite team’s base to win. When a user participates in a match, the LoL system automatically allocates teams. Players have no choice but to team up with strangers, there is always a possibility of forming a team with trolls. Trolls, who post inflammatory and digressive messages or disturb gaming intentionally, not only lead the team to defeat, but also ruin all other team users’ in-game experience badly. To defeat the enemy, all five players should cooperate with each other by taking different champions and roles. Therefore it is very important to find out if there are any trolls, who are not cooperative, in the same team before the game. 
+Globally League of Legend(i.e. LOL), one of the multiplayer online battle games, is still popular. In LOL, users split into two teams and destroy the opposite team’s base to win. When a user participates in a match, the LoL system automatically allocates teams. Players have no choice but to team up with strangers, there is always a possibility of forming a team with trolls. Trolls, who post inflammatory and digressive messages or disturb gaming intentionally, not only lead the team to defeat, but also ruin all other team users’ in-game experience badly. To defeat the enemy, all five players should cooperate with each other by taking different champions and roles. Therefore it is very important to find out if there are any trolls, who are not cooperative, in the same team before the game. 
 
 Nowadays, most of the LoL users search their team members on the game log search site like op.gg, fow.kr, while they are waiting for the match to start. These search engines offer statistical data such as continuous winning rate, main champions and main roles, which might be useful sources for user to assume whether teammates are trolls or not. However, Information from these sites are insufficient to figure out troll teammates. Since the sites only contain game logs returned by Riot’s api, they cannot offer any direct factors to judge trolls, such as using violent words, intentionally ruining the game or fleeing the game. 
 
@@ -21,6 +21,7 @@ Upon successful sign in, user will be able to report troll teammates. User can o
 Without logging in, any person can use a search engine freely. Troll Detector offers two search modes - Single search and Multi Search. In most cases, LoL players can use our search engine while they meet new team members in game. Multi Search mode will display the search result of all five team members with proper parsing process on a copy-and-pasted game entry message, while single search only shows the result matched with input summoner ID. Similar to other search engines, we will display searched player’s game history data related to assumption of trolls, but in a better visualization way. Unlike other conventional searches, our results also contain MP and tags, which could directly backup user’s decision on troll teammates. By searching teammates on our search engine, users can make a proper decision whether to play a match with current teammates or try to meet other teammates.   
    
 Overall, LoL players could avoid trolls by using a search engine on Troll Detector and could report trolls who present them the uncomfortable game experience. By collecting user reports based on the authentication process we can provide qualitative data in the form of MP and tags. Combination of quantitative player’s history game log with other players comments, our user can overcome previous limitations of current trolling prevention actions by our service. Furthermore, once this service is well established a cleaner game culture can be created.  
+TODO: reduce about 200 words
 
 ## Key Terms
 There are some key terms used in LoL and our service.
@@ -384,13 +385,15 @@ There are some key terms used in LoL and our service.
 > *Auto-complete summonerID dropdown is based on the Riot api call of the user’s recent 10 matches.
 > 4. If the user chooses summonerID among one of the dropdowns then [Authentication] button status changes to authenticated and being disabled.
 > 5. If the user types summonerID without auto-complete then the user should click on [Authentication] button before further reporting.
-> *Without authentication, the user cannot write down any downside text field.
 > 7. By clicking the [Authentication] Button, call the authentication process. 
-> *Call Riot api with the user's summoner name, get a recent 100 match record and extract teammates the user actually play with. Then compare it with ? ? user typed summonerID, if it exists then authentication button status turn into authenticated. If not post alert message.
-> 8. After authentication, the user can grade MP of summoner. : range?
+> 8. After authentication, the user can grade MP of summoner. 
 > 9. After grading user can multi select tags that describe attitude of summonerID with toggle buttons.
 > 10. After then user can write down text field for further comment(optional).
 > 11. User clicks on [report] button, then all information send to server database.
 
-Exceptions:
-Acceptance Test:
+**Exceptions** 
+> * If the user enters a name of a summoner whose name does not match to recently matching teammates, the user gets an error message, _authentication failed._
+> * If the user doesn't check any tags, the user gets an error message, _Please check the tags for reporting ._
+
+**Acceptance Test**
+> * When the user puts name of summoner, then authenticated, adjust MP range, check appropriate tags, then click `submit`  button, the user will get the submission success message.
