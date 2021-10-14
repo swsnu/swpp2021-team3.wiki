@@ -291,20 +291,23 @@ Overall, LoL players could avoid trolls by using a search engine on Troll Detect
 
 **Scenario** 
 > 1-1. The user selects `single search` at the toggle bar,  enters the name of a summoner at the search box, and clicks the `search` button, or hits the enter key.
-> 
+>
 > 1-2. The user clicks the name of the summoner at the list of multi-search search results.
 > 
 > 2. The user can look over the information of the summoner.
-> 	* Tier
-> 	* Manner Tier / Point
-> 	* The number of reports
-> 	* User capabilities summary
-> 	* User game records
-> 
+> * Tier
+> * Manner Tier / Point
+> * The number of reports
+> * User capabilities summary
+> * User game records 
+> > * Victory / Defeat
+> > * Kill score
+> > * K/D/A
+> > * Item list
 > 3. The user can single-search again at this page.
 
 **Exceptions** 
-> * If the user enters the name of the summoner who does not exist, the user gets the error message, /Summoner does not exist./
+> * If the user enters the name of the summoner who does not exist, the user gets the error message, _Summoner does not exist._
 
 **Acceptance Test**
 > * When the user enters the name of the summoner, the user can view the sound information of the summoner.
@@ -324,16 +327,19 @@ Overall, LoL players could avoid trolls by using a search engine on Troll Detect
 **Scenario** 
 > 1. The user selects `multi search` at the toggle bar,  enters the names of the teammate summoners at the search box, and clicks the `search` button, or hits the enter key.
 > 2. The user can look over the information of the summoners.
-> 	* Tier
-> 	* Manner Tier / Point
-> 	* The number of reports
-> 	* User capabilities summary
-> 	* User game records
-> 	* `Detail` button
+> * Tier
+> * Manner Tier / Point
+> * The number of reports
+> * User capabilities summary
+> * User game records 
+> > * Victory / Defeat
+> > * Kill score
+> > * K/D/A
+> > * Item list
 > 3. The user can multi-search again on this page.
 
 **Exceptions** 
-> * If the user enters a text containing the name of the summoner who does not exist, the user gets the error message, /Summoner does not exist./
+> * If the user enters a text containing the name of the summoner who does not exist, the user gets the error message, _Summoner does not exist._
 
 **Acceptance Test**
 > * When the user enters the names of the summoners, the user can view the sound information of all the summoners.
@@ -345,7 +351,7 @@ Overall, LoL players could avoid trolls by using a search engine on Troll Detect
 
 **Actores:** Those who want to report teammates as a troll? (좋은 평가 남기기도 하는지?)
 
-**Precondition:** User should be logged in with his/her own account before. After logging in, the user is currently in the search page.
+**Precondition:** User should be logged in with his/her own account before. After logging in, the user is currently on the search page.
 
 **Trigger:** User clicks on [Report] Button.
 
