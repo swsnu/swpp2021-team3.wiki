@@ -47,14 +47,14 @@ Overall, LoL players could avoid trolls by using a search engine on Troll Detect
 ## User Story
 |No.|Feature|Sprint No.|
 |:---:|:---:|:---:|
-|1|Sign up|3|
-|2|Login|3|
-|3|Find User Info|3|
-|4|My Page|5|
-|5|Main Page|5|
-|6|Single-Search|3|
-|7|Multi-Search|4|
-|8|Reporting|4|
+|1|[Sign Up](https://github.com/swsnu/swpp2021-team3/wiki/Requirements-and-Specifications#user-story-1)|3|
+|2|[Login](https://github.com/swsnu/swpp2021-team3/wiki/Requirements-and-Specifications#user-story-2)|3|
+|3|[Find User Info](https://github.com/swsnu/swpp2021-team3/wiki/Requirements-and-Specifications#user-story-3)|3|
+|4|[My Page](https://github.com/swsnu/swpp2021-team3/wiki/Requirements-and-Specifications#user-story-4--mypage)|5|
+|5|[Main Page](https://github.com/swsnu/swpp2021-team3/wiki/Requirements-and-Specifications#user-story-5-search-page-main)|5|
+|6|[Single-Search](https://github.com/swsnu/swpp2021-team3/wiki/Requirements-and-Specifications#user-story-6)|3|
+|7|[Multi-Search](https://github.com/swsnu/swpp2021-team3/wiki/Requirements-and-Specifications#user-story-7)|4|
+|8|[Reporting](https://github.com/swsnu/swpp2021-team3/wiki/Requirements-and-Specifications#user-story-8)|4|
 
 ### User Story 1
 
