@@ -31,10 +31,10 @@ Overall, LoL players could avoid trolls by using a search engine on Troll Detect
 
 
 ## Customer
-> Any LOL players who are curious whether they have trolls as their teammates
-> Any LOL players who have suffered from trolls and want to report trolls
-> Any LOL players who have witnessed trolls and want to report trolls
-> Any LOL players want to examine their own report history for self-check
+* Any LOL players who are curious whether they have trolls as their teammates
+* Any LOL players who have suffered from trolls and want to report trolls
+* Any LOL players who have witnessed trolls and want to report trolls
+* Any LOL players want to examine their own report history for self-check
 
 
 ## Competitive Landsacpe
