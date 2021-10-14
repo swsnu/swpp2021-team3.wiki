@@ -31,10 +31,10 @@ Overall, LoL players could avoid trolls by using a search engine on Troll Detect
 
 
 ## Customer
--Any LOL players who are curious whether they have trolls as their teammates
--Any LOL players who have suffered from trolls and want to report trolls
--Any LOL players who have witnessed trolls and want to report trolls
--Any LOL players want to examine their own report history for self-check
+> Any LOL players who are curious whether they have trolls as their teammates
+> Any LOL players who have suffered from trolls and want to report trolls
+> Any LOL players who have witnessed trolls and want to report trolls
+> Any LOL players want to examine their own report history for self-check
 
 
 ## Competitive Landsacpe
@@ -341,30 +341,32 @@ Overall, LoL players could avoid trolls by using a search engine on Troll Detect
 **Acceptance Test**
 > * When the user enters the names of the summoners, the user can view the sound information of all the summoners.
 
+***
+
 ### User Story 8
-Feature: Report
+**Feature:** Report
 
-Actores: Those who want to report teammates as a troll? (좋은 평가 남기기도 하는지?)
+**Actores:** Those who want to report teammates as a troll? (좋은 평가 남기기도 하는지?)
 
-Precondition: User should be logged in with his/her own account before. After logging in, the user is currently in the search page.
+**Precondition:** User should be logged in with his/her own account before. After logging in, the user is currently in the search page.
 
-Trigger: User clicks on [Report] Button.
+**Trigger:** User clicks on [Report] Button.
 
-Scenario: 
-Clicking on [Report] button, Not logged in users redirect to <Log in> page.
-Clicking on [Report] button, Logged in users redirect to <Report> page. 
-User types summonerID who want to report as trolls.
-While typing summonerID, the user can choose one of the auto-complete summonerID dropdowns or typing all the summoner name by himself/herself.
-*Auto-complete summonerID dropdown is based on the Riot api call of the user’s recent 10 matches.
-If the user chooses summonerID among one of the dropdowns then [Authentication] button status changes to authenticated and being disabled.
-If the user types summonerID without auto-complete then the user should click on [Authentication] button before further reporting.
-*Without authentication, the user cannot write down any downside text field.
-By clicking the [Authentication] Button, call the authentication process. 
-*Call Riot api with the user's summoner name, get a recent 100 match record and extract teammates the user actually play with. Then compare it with user typed summonerID, if it exists then authentication button status turn into authenticated. If not post alert message.
-After authentication, the user can grade MP of summoner. : range?
-After grading user can multi select tags that describe attitude of summonerID with toggle buttons.
-After then user can write down text field for further comment(optional).
-User clicks on [report] button, then all information send to server database.
+**Scenario:** 
+> 1. Clicking on [Report] button, Not logged in users redirect to <Log in> page.
+> 2. Clicking on [Report] button, Logged in users redirect to <Report> page. 
+> 3. User types summonerID who want to report as trolls.
+> While typing summonerID, the user can choose one of the auto-complete summonerID dropdowns or typing all the summoner name by himself/herself.
+> *Auto-complete summonerID dropdown is based on the Riot api call of the user’s recent 10 matches.
+> 4. If the user chooses summonerID among one of the dropdowns then [Authentication] button status changes to authenticated and being disabled.
+> 5. If the user types summonerID without auto-complete then the user should click on [Authentication] button before further reporting.
+> *Without authentication, the user cannot write down any downside text field.
+> 7. By clicking the [Authentication] Button, call the authentication process. 
+> *Call Riot api with the user's summoner name, get a recent 100 match record and extract teammates the user actually play with. Then compare it with ? ? user typed summonerID, if it exists then authentication button status turn into authenticated. If not post alert message.
+> 8. After authentication, the user can grade MP of summoner. : range?
+> 9. After grading user can multi select tags that describe attitude of summonerID with toggle buttons.
+> 10. After then user can write down text field for further comment(optional).
+> 11. User clicks on [report] button, then all information send to server database.
 
 Exceptions:
 Acceptance Test:
