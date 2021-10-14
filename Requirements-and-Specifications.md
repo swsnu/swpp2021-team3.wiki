@@ -27,14 +27,14 @@ Overall, LoL players could avoid trolls by using a search engine on Troll Detect
 |position|포지션|5 parts of each team. Each position takes charge of each part of the map. There are Top Laner, Jungler, Mid Laner, Bot Laner, and Support.|
 |tier|티어|The hierarchy of the score of the summoner that fluctuates with each victory/defeat.|
 |queue|큐|Waiting until 10 summoners for each position with the similar tier gather.|
-|single-search|단일 검색|Search for the information of one summoner.|
-|multi-search|멀티 검색|Search for the information of the 4 summoners who become on the same team.|
-|match|매치||
-|troll|트롤||
-|reporting|신고||
-|MP|매너 포인트||
-|tags|태그||
-|match log|매치 기록||
+|single-search|단일검색|Search for the information of one summoner.|
+|multi-search|멀티검색|Search for the information of the 4 summoners who become on the same team.|
+|match|매치|Becoming a team with other summoners|
+|troll|트롤|A summoner building a champion differently, using a champion in a different role or playing a champion well enough to the point that﻿ it's extremely frustrating. Or a summoner using bad words or having a bad attitude during the game.|
+|report|신고|Report a troll summoner with valid reasons.|
+|MP|매너 포인트|The points fluctuating with the number of reports that a summoner receives.|
+|tags|태그|Keywords that identify each troll action.|
+|match log|매치 기록|The logs of the history of a summoner's recent matches|
 
 ## Customer
 * Any LOL players who are curious whether they have trolls as their teammates
