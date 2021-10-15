@@ -16,12 +16,12 @@ Moreover, the current report system on LoL cannot satisfy users at all. Report o
 ## Project Abstract
 Troll Detector is a search and reporting platform of ill-mannered game players. This service can solve current situations by authentication-based reporting and user report-based Troll search engine. 
 
-Upon successful sign in, user will be able to report troll teammates. User can only write comments on team members who actually played recently in the same team. By authentication process, comparing to the user's match history of data from Riot api, Troll Detector could prevent intentional abuse and improve reliability of the search result. If authenticated, user can grade teammate’s Manner Point and choose tags that could describe the manner of the teammate. 
+Upon successful sign in, user will be able to report troll teammates. User can only write comments on team members who actually played recently in the same team. After proper authentication process, user can grade teammate’s Manner Point and choose tags that could describe the manner of the teammate. 
 
-Without logging in, any person can use a search engine freely. Troll Detector offers two search modes - Single search and Multi Search. In most cases, LoL players can use our search engine while they meet new team members in game. Multi Search mode will display the search result of all five team members with proper parsing, while single search only shows the result matched with input summoner ID. Similar to other search engines, we will display searched player’s game history data related to assumption of trolls, but in a better visualization way. Unlike other conventional searches, our results also contain MP and tags, which could directly backup user’s decision on troll teammates. By searching teammates on our search engine, users can make a proper decision whether to play a match with current teammates or try to meet other teammates.   
-    
+Without logging in, any person can use a search engine freely. Troll Detector offers two search modes - Single search and Multi Search. In most cases, LoL players can use our search engine while they meet new team members in game. Multi Search mode will display the search result of all five team members with proper parsing, while single search only shows the result matched with input summoner ID. Similar to other search engines, we will display searched player’s game history data related to assumption of trolls, but in a better visualization way. Unlike other conventional searches, our results also contain Manner Point and tags, which could directly backup user’s decision on troll teammates. By searching teammates on our search engine, users can make a proper decision whether to play a match with current teammates or try to meet other teammates.   
+
 Overall, LoL players could avoid trolls by using a search engine on Troll Detector and could report trolls who present them the uncomfortable game experience. This service will overcome limitation of current trolling prevention actions, futhermore, help to create cleaner game culture.
-(283 words)
+(259 words)
 
 ## Key Terms
 There are some key terms used in LoL and our service.
@@ -59,9 +59,13 @@ There are some key terms used in LoL and our service.
 |TrollDetector|O|O|O|O|O|O|O|O|
 
 Three Major Strengths of Troll Detector:
-(1) Authentication-based reporting
-(2) User-report-based search engine
-(3) User-friendly Interface 
+(1) Authentication-based Reporting
+Unlike other services Troll Detector only lets users write comments on team members who actually played recently in the same team. By authentication process, comparing to the user's match history of data from Riot api, Troll Detector could prevent intentional abuse and improve reliability of the search result.
+(2) User-report-based Search Engine
+By collecting user reports based on the authentication process Troll Detector could provide qualitative data like Manner Point and tags. Combination of quantitative player’s history game log with other players' comments, users of Troll Detector can get at most directly related information to judge whether their teammates are troll or not.
+(3) User-friendly Interface
+Currently most of the other services focus on offering more data, which leads to messy User Interface. Based on the user interview, Troll Detector enhanced user-friendliness by refining information and visualizing them in better way.
+
 
 ## User Interface Requirements
 <img width="5106" alt="wireframe" src="https://user-images.githubusercontent.com/23206392/137417882-03f9809e-2904-444a-b93d-e898cba45080.png">
