@@ -14,14 +14,14 @@ Moreover, the current report system on LoL cannot satisfy users at all. Report o
 
 
 ## Project Abstract
-Troll Detector is a search and reporting platform of ill-mannered game players. Troll Detector can solve current situations by authentication-based reporting and user report-based Troll search engine. 
+Troll Detector is a search and reporting platform of ill-mannered game players. This service can solve current situations by authentication-based reporting and user report-based Troll search engine. 
 
-Upon successful sign in, user will be able to report troll teammates. User can only write comments on team members who actually played recently in the same team. By authentication process, comparing to the user's match history of data from Riot api, Troll Detector could prevent intentional abuse and improve reliability of the Troll search result. If authenticated, user can grade teammate’s ‘Manner Point’(i.e. MP) and choose tags that could describe the manner of the teammate. Player with the inappropriate manner could receive lower MP with related tags such as #Cursing #Throwing. If there is more to report, users can write down the optional text field in their real words like “This player cursed my parents with extremely bad words.” This MP and tags data will be shown as the search result and act as a direct source to determine whether the searched player is a troll or not.
+Upon successful sign in, user will be able to report troll teammates. User can only write comments on team members who actually played recently in the same team. By authentication process, comparing to the user's match history of data from Riot api, Troll Detector could prevent intentional abuse and improve reliability of the search result. If authenticated, user can grade teammate’s Manner Point and choose tags that could describe the manner of the teammate. 
 
-Without logging in, any person can use a search engine freely. Troll Detector offers two search modes - Single search and Multi Search. In most cases, LoL players can use our search engine while they meet new team members in game. Multi Search mode will display the search result of all five team members with proper parsing process on a copy-and-pasted game entry message, while single search only shows the result matched with input summoner ID. Similar to other search engines, we will display searched player’s game history data related to assumption of trolls, but in a better visualization way. Unlike other conventional searches, our results also contain MP and tags, which could directly backup user’s decision on troll teammates. By searching teammates on our search engine, users can make a proper decision whether to play a match with current teammates or try to meet other teammates.   
-   
-Overall, LoL players could avoid trolls by using a search engine on Troll Detector and could report trolls who present them the uncomfortable game experience. By collecting user reports based on the authentication process we can provide qualitative data in the form of MP and tags. Combination of quantitative player’s history game log with other players comments, our user can overcome previous limitations of current trolling prevention actions by our service. Furthermore, once this service is well established a cleaner game culture can be created.  
-TODO: reduce about 200 words
+Without logging in, any person can use a search engine freely. Troll Detector offers two search modes - Single search and Multi Search. In most cases, LoL players can use our search engine while they meet new team members in game. Multi Search mode will display the search result of all five team members with proper parsing, while single search only shows the result matched with input summoner ID. Similar to other search engines, we will display searched player’s game history data related to assumption of trolls, but in a better visualization way. Unlike other conventional searches, our results also contain MP and tags, which could directly backup user’s decision on troll teammates. By searching teammates on our search engine, users can make a proper decision whether to play a match with current teammates or try to meet other teammates.   
+    
+Overall, LoL players could avoid trolls by using a search engine on Troll Detector and could report trolls who present them the uncomfortable game experience. This service will overcome limitation of current trolling prevention actions, futhermore, help to create cleaner game culture.
+(283 words)
 
 ## Key Terms
 There are some key terms used in LoL and our service.
@@ -391,19 +391,18 @@ Three Major Strengths of Troll Detector:
 **Scenario:** 
 > 1. Clicking on `Report` button, Not logged in users redirect to <Log in> page.
 > 2. Clicking on `Report` button, Logged in users redirect to <Report> page. 
-> 3. User types summonerID who want to report as trolls.
-> While typing summonerID, the user can choose one of the auto-complete summonerID dropdowns or typing all the summoner name by himself/herself.
-> 4. If the user chooses summonerID among one of the dropdowns then `Authentication` button status changes to authenticated and being disabled.
-> 5. If the user types summonerID without auto-complete then the user should click on `Authentication` button before further reporting.
-> 7. By clicking the `Authentication` Button, call the authentication process. 
-> 8. After authentication, the user can grade MP of summoner. 
-> 9. After grading user can multi select tags that describe attitude of summonerID with toggle buttons.
-> 10. After then user can write down text field for further comment(optional).
-> 11. User clicks on `Report` button, then all information send to server database.
+> 3. User types summonerID who want to report as trolls. While typing summonerID, the user can choose one of the auto-complete summonerID dropdowns or typing all the summonerID by himself/herself.
+> 3-1. If the user chooses summonerID among one of the dropdowns then `Authentication` button status changes to authenticated.
+> 3-2-1. If the user types summonerID without choosing dropdown then the user should click on `Authentication` button before further reporting.
+> 3-2-2. By clicking the `Authentication` Button, call the authentication process. 
+> 4. After authentication, the user can grade Manner Point of summoner. 
+> 5. After grading user can multi select tags that describe attitude of summonerID with toggle buttons.
+> 6. After then user can write down text field for further comment(optional).
+> 7. User clicks on `Submit` button, then all information send to server database.
 
 **Exceptions** 
 > * If the user enters a name of a summoner whose name does not match to recently matching teammates, the user gets an error message, _authentication failed._
 > * If the user doesn't check any tags, the user gets an error message, _Please check the tags for reporting ._
 
 **Acceptance Test**
-> * When the user puts name of summoner, then authenticated, adjust MP range, check appropriate tags, then click `submit`  button, the user will get the submission success message.
+> * When the user puts name of summoner, then authenticated, adjust Manner Point range, check appropriate tags, then click `submit`  button, the user will get the submission success message.
