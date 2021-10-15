@@ -424,4 +424,4 @@ Currently most of the other services focus on offering more data, which leads to
 > * If the user doesn't check any tags, the user gets an error message, _Please check the tags for reporting._
 
 **Acceptance Test**
-> * When user puts name of summoner, then authenticated, adjust Manner Point range, check appropriate tags, then click `submit`  button, the user will get the submission success message.
+> * When user puts name of summoner, then authenticated, adjust Manner Point range, check appropriate tags, then click `Submit`  button, the user will get the submission success message.
