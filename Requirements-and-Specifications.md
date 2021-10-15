@@ -92,7 +92,7 @@ Currently most of the other services focus on offering more data, which leads to
 |7|[Multi Search](https://github.com/swsnu/swpp2021-team3/wiki/Requirements-and-Specifications#user-story-7)|4|
 |8|[Reporting](https://github.com/swsnu/swpp2021-team3/wiki/Requirements-and-Specifications#user-story-8)|4|
 
-### User Story 1
+### User Story 1 : Sign up
 
 **Feature:** Sign Up
 
@@ -131,7 +131,7 @@ Currently most of the other services focus on offering more data, which leads to
 
 ***
 
-### User Story 2
+### User Story 2 : Login
 
 **Feature:** Login
 
@@ -156,7 +156,7 @@ Currently most of the other services focus on offering more data, which leads to
 > * When user fills in required information correctly for login and clicks on `Login` button, the user should be logged in successfully and redirected to Main page.
 
 ***
-### User Story 3
+### User Story 3 : Finding User Info
 
 **Feature:** Finding User Information
 
@@ -256,7 +256,7 @@ Currently most of the other services focus on offering more data, which leads to
 > * When user enters the address, the user is directed to the Main page.
 > * On the Main page, all the information appears without any error.
 
-**[5-2. Search at the  Main page]**
+**[5-2. Search at the Main page]**
 
 **Feature:** Single Search / Multi Search at the Main page
 
@@ -324,7 +324,7 @@ Currently most of the other services focus on offering more data, which leads to
 
 ***
 
-### User Story 6
+### User Story 6 : Single Search Result
 
 **Feature:** Single Search result
 
@@ -365,9 +365,9 @@ Currently most of the other services focus on offering more data, which leads to
 
 ***
 
-### User Story 7
+### User Story 7 : Multi Search Result
 
-**Feature:** Multi-search result
+**Feature:** Multi Search result
 
 **Actors:** User who wants to get the information of the teammates or several users at once
 
@@ -399,7 +399,8 @@ Currently most of the other services focus on offering more data, which leads to
 
 ***
 
-### User Story 8
+### User Story 8 : Report
+
 **Feature:** Report
 
 **Actores:** User who wants to report teammates as a troll
