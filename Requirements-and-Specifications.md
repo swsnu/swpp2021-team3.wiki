@@ -6,7 +6,11 @@
 ```
 
 ## Backgrounds
-League of Legend(i.e. LOL), one of the multiplayer online battle games, is still globally popular. In LOL, users split into two teams and destroy the opposite team’s base to win. When a user participates in a match, the LoL system automatically allocates teams. Players have no choice but to team up with strangers, there is always a possibility of forming a team with trolls. Trolls, who post inflammatory and digressive messages or disturb gaming intentionally, not only lead the team to defeat, but also ruin all other team users’ in-game experience badly. To defeat the enemy, all five players should cooperate with each other by taking different champions and roles. Therefore it is very important to find out if there are any trolls, who are not cooperative, in the same team before starting the game. 
+League of Legend(i.e. LOL), one of the multiplayer online battle games, is still globally popular. In LOL, users split into two teams and destroy the opposite team’s base to win. When a user participates in a match, the LoL system automatically allocates teams like below.
+ 
+<img width="450" alt="lol queue picture" src="https://user-images.githubusercontent.com/55074514/137491959-57167402-a7a2-46ee-89f7-2757095ee101.png">
+
+Players have no choice but to team up with strangers, there is always a possibility of forming a team with trolls. Trolls, who post inflammatory and digressive messages or disturb gaming intentionally, not only lead the team to defeat, but also ruin all other team users’ in-game experience badly. To defeat the enemy, all five players should cooperate with each other by taking different champions and roles. Therefore it is very important to find out if there are any trolls, who are not cooperative, in the same team before starting the game. 
 
 Nowadays, most of the LoL users search their team members on the game log search site like op.gg, fow.kr, while they are waiting for the match to start. These search engines offer statistical data such as continuous winning rate, main champions and main roles, which might be useful sources for user to assume whether teammates are trolls or not. However, information from these sites are insufficient to figure out troll teammates. Since the sites only contain game logs returned by Riot’s api, they cannot offer any direct factors to judge trolls, such as using violent words, intentionally ruining the game or fleeing the game. 
 
