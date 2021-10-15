@@ -85,6 +85,8 @@ Currently most of the other services focus on offering more data, which leads to
 <img width="5106" alt="wireframe" src="https://user-images.githubusercontent.com/23206392/137417882-03f9809e-2904-444a-b93d-e898cba45080.png">
 
 ## User Story
+We will prepare required documents, UI/Design, and settings for coding in Sprint 2, and then implement below features in Sprint 3, 4, and 5 in detail. 
+
 |No.|Feature|Sprint No.|
 |:---:|:---:|:---:|
 |1|[Sign Up](https://github.com/swsnu/swpp2021-team3/wiki/Requirements-and-Specifications#user-story-1)|3|
