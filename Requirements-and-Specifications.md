@@ -53,7 +53,7 @@ There are some key terms used in LoL and our service.
 * Any LOL players want to examine their own report history for self-check
 
 
-## Competitive Landsacpe
+## Competitive Landscape
 | |Search results of summoner's game log|MultiSearch|Report trolls|Authentication|Search result of trolls|well-visualized of search data|one-to-one matching summonerID and user|Ad-free| 
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 |op.gg|O|O|X|X|X|X|X|X|
