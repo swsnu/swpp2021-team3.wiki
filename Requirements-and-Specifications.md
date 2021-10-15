@@ -409,11 +409,10 @@ Currently most of the other services focus on offering more data, which leads to
 > 2. Clicking on `Report` button, logged in user is redirected to Report page. 
 > 3. User types summoner name whom user wants to report as a troll. While typing summonerID, the user can choose one of the auto-complete summonerID dropdowns or typing all the summonerID by himself or herself.
 >
->       3-1. If the user chooses summoner name among one of the dropdowns, then `Authentication` button status changes to authenticated.
+>       - If the user chooses summoner name among one of the dropdowns, then `Authentication` button status changes to authenticated.
 >
->       3-2-1. If the user types summonerID without choosing dropdown, then the user should click on `Authentication` button before further reporting.
+>       - If the user types summonerID without choosing dropdown, then the user should click on `Authentication` button before further reporting.
 >
->       3-2-2. By clicking the `Authentication` Button, call the authentication process. 
 > 4. After authentication, the user can grade Manner Point of summoner. 
 > 5. After grading, user can multi select tags that describe attitude of summoner with toggle buttons.
 > 6. (Optional) After then user can write down text field for further comment.
