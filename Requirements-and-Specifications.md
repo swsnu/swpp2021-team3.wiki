@@ -64,7 +64,7 @@ Three Major Strengths of Troll Detector:
 (3) User-friendly Interface 
 
 ## User Interface Requirements
-<a href="https://ibb.co/q179LYH"><img src="https://i.ibb.co/w6BCZhn/wireframe.png" alt="wireframe" border="0" /></a>
+<img width="5106" alt="wireframe" src="https://user-images.githubusercontent.com/23206392/137417882-03f9809e-2904-444a-b93d-e898cba45080.png">
 
 ## User Story
 |No.|Feature|Sprint No.|
