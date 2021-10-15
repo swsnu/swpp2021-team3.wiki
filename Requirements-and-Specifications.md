@@ -16,6 +16,10 @@ Nowadays, most of the LoL users search their team members on the game log search
 
 Moreover, the current report system on LoL cannot satisfy users at all. Reports on trolls are frequently ignored and punishment on reported users are not enough. 
 
+If you want to get some more information about LoL, you can see these videos :
+- [LoL Beginner Guide 1 (KO)](https://www.youtube.com/watch?v=e1621jqS-YE)
+- [LoL Beginner Guide 2 (EN)](https://www.youtube.com/watch?v=0uyLRPmmYPk)
+
 
 ## Project Abstract
 Troll Detector is a search and reporting platform of ill-mannered game players. This service can solve current situations by authentication-based reporting and user report-based Troll search engine. 
