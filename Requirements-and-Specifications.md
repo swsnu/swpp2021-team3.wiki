@@ -242,7 +242,7 @@ We will prepare required documents, UI/Design, and settings for coding in Sprint
 
 **Actors:** User who accesses the web service
 
-**Precondition:** -
+**Precondition:** There is no precondition
 
 **Trigger:** User enters the address of the service.
 
@@ -301,9 +301,6 @@ We will prepare required documents, UI/Design, and settings for coding in Sprint
 **Scenario** 
 > 1. User accesses the web page by entering the address.
 > 2. User clicks the  `Login` button on the Main page
-
-**Exceptions** 
-> -
 
 **Acceptance Test**
 > * When user clicks the  `Login` button, the user will be redirected to the Login page.
