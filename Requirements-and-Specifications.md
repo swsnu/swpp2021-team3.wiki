@@ -82,7 +82,7 @@ Currently most of the other services focus on offering more data, which leads to
 
 
 ## User Interface Requirements
-<img width="5106" alt="wireframe" src="https://user-images.githubusercontent.com/23206392/137417882-03f9809e-2904-444a-b93d-e898cba45080.png">
+![wireframe1016](https://user-images.githubusercontent.com/23206392/137570940-8d418234-53d7-43a7-a107-f5e0d42ee883.png)
 
 ## User Story
 We will prepare required documents, UI/Design, and settings for coding in Sprint 2, and then implement below features in Sprint 3, 4, and 5 in detail. 
