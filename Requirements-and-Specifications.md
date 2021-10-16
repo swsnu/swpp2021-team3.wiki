@@ -1,8 +1,8 @@
-# Team 3
+# Team 3 : Troll Detector
 
 ## Document Revision History
 ```
-2021-10-16 [v1.0] initial version
+Rev. 1.0 2021-10-16 - initial version
 ```
 
 ## Backgrounds
@@ -10,9 +10,9 @@ League of Legend(i.e. LOL), one of the multiplayer online battle games, is still
  
 <img width="450" alt="lol queue picture" src="https://user-images.githubusercontent.com/55074514/137491959-57167402-a7a2-46ee-89f7-2757095ee101.png">
 
-Players have no choice but to team up with strangers, there is always a possibility of forming a team with trolls. Trolls, who post inflammatory and digressive messages or disturb gaming intentionally, not only lead the team to defeat, but also ruin all other team users’ in-game experience badly. To defeat the enemy, all five players should cooperate with each other by taking different champions and roles. Therefore it is very important to find out if there are any trolls, who are not cooperative, in the same team before starting the game. 
+Players have no choice but to team up with strangers, there is always a possibility of forming a team with trolls. Trolls, who post inflammatory and digressive messages or disturb gaming intentionally, not only lead the team to defeat, but also ruin all other team users’ in-game experience badly. To defeat the enemy, all five players should cooperate with each other by taking different champions and roles. Therefore, it is very important to find out if there are any trolls, who are not cooperative, in the same team before starting the game. 
 
-Nowadays, most of the LoL users search their team members on the game log search site like op.gg, fow.kr, while they are waiting for the match to start. These search engines offer statistical data such as continuous winning rate, main champions and main roles, which might be useful sources for user to assume whether teammates are trolls or not. However, information from these sites are insufficient to figure out troll teammates. Since the sites only contain game logs returned by Riot’s api, they cannot offer any direct factors to judge trolls, such as using violent words, intentionally ruining the game or fleeing the game. 
+Nowadays, most of the LoL users search their team members on the game log search site like op.gg or fow.kr, while they are waiting for the match to start. These search engines offer statistical data such as continuous winning rate, main champions and main roles, which might be useful sources for user to assume whether teammates are trolls or not. However, information from these sites are insufficient to figure out troll teammates. Since the sites only contain game logs returned by Riot’s api, they cannot offer any direct factors to judge trolls, such as using violent words, intentionally ruining the game or fleeing the game. 
 
 Moreover, the current report system on LoL cannot satisfy users at all. Reports on trolls are frequently ignored and punishment on reported users are not enough. 
 
@@ -26,9 +26,9 @@ Troll Detector is a search and reporting platform of ill-mannered game players. 
 
 Upon successful sign in, user will be able to report troll teammates. User can only write reports on team members who actually played recently in the same team. After proper authentication process, user can grade teammate’s Manner Point and choose tags that could describe the manner of the teammate. 
 
-Without logging in, any person can use a search engine freely. Troll Detector offers two search modes - 'Single search' and 'Multi Search'. In most cases, LoL players can use our search engine while they meet new team members in game. Multi Search mode will display the search result of all five team members with proper format parsing, while single search only shows the result matched with input summoner ID. Similar to other search engines, we will display searched player’s game history data related to assumption of trolls, but in a better visualization way. Unlike other conventional searches, our results also contain Manner Point and tags, which could directly backup user’s decision on troll teammates. By searching teammates on our search engine, users can make a proper decision whether to play a match with current teammates or try to meet other teammates.   
+Without logging in, any person can use a search engine freely. Troll Detector offers two search modes - 'Single Search' and 'Multi Search'. In most cases, LoL players can use our search engine while they meet new team members in game. Multi Search mode will display the search result of all five team members with proper format parsing, while single search only shows the result matched with input summoner name. Similar to other search engines, we will display searched player’s game history data related to assumption of trolls, but in a better visualization way. Unlike other conventional searches, our results also contain Manner Point and tags, which could directly backup user’s decision on troll teammates. By searching teammates on our search engine, users can make a proper decision whether to play a match with current teammates or try to meet other teammates.   
 
-Overall, LoL players could avoid trolls by using a search engine on Troll Detector and could report trolls who present them the uncomfortable game experience. This service will overcome limitation of current trolling prevention actions, futhermore, help to create cleaner game culture.
+Overall, LoL players could avoid trolls by using a search engine on Troll Detector and could report trolls who present them the uncomfortable game experience. This service will overcome limitation of current trolling prevention actions, furthermore, help to create cleaner game culture.
 (260 words)
 
 ## Key Terms
@@ -409,7 +409,7 @@ We will prepare required documents, UI/Design, and settings for coding in Sprint
 
 **Feature:** Report
 
-**Actores:** User who wants to report teammates as a troll
+**Actors:** User who wants to report teammates as a troll
 
 **Precondition:** User should be logged in with his or her own account before. After logging in, the user is currently on the Search page.
 
@@ -434,4 +434,4 @@ We will prepare required documents, UI/Design, and settings for coding in Sprint
 > * If the user doesn't check any tags, the user gets an error message, _Please check the tags for reporting._
 
 **Acceptance Test**
-> * When user puts name of summoner, then authenticated, adjust Manner Point range, check appropriate tags, then click `Submit`  button, the user will get the submission success message.
+> * When user puts name of the summoner, then authenticated, adjust Manner Point range, check appropriate tags, then click `Submit`  button, the user will get the submission success message.
