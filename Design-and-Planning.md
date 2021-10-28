@@ -5,6 +5,7 @@
 
 ## System Architecture
 <img width="617" alt="스크린샷 2021-10-28 오후 8 06 19" src="https://user-images.githubusercontent.com/55074514/139247189-aec35830-ea47-4261-9701-13364fe2fc98.png">
+<img width="617" alt="스크린샷 2021-10-28 오후 8 06 19" src="https://user-images.githubusercontent.com/55074550/139251704-2313b5d5-914f-4180-8618-5051b7bdaa57.jpeg">
 
 - Frontend
     - Frontend Library: React.js
