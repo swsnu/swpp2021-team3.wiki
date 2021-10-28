@@ -181,7 +181,7 @@ _[Report Related]_
 ||my reports|Get My Report|medium|1|4|윤수||
 |||My Report Logs Pagination|medium|1|4|윤수||
 |||Render `My Reports` Page|medium|1|4|은채||
-|||UX Design and CSS|medium|3,4|우진||
+|||UX Design and CSS|medium|20|3,4|우진||
 
 ## Testing Plan
 ### Unit Test
