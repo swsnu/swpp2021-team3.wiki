@@ -495,6 +495,8 @@
                     				"tier" : "tier",
                     				"KDA" : "kda(string)",
                     				"champion" : "champion",
+                                                "lane" : "lane"
+
                     			} , ... (team A members, team B members)
                     		],
                     		"kill_score" : ["team A score", "team B score"],
@@ -510,6 +512,7 @@
                     				"tier" : "tier",
                     				"KDA" : "kda(string)",
                     				"champion" : "champion",
+                                                "lane" : "lane"
                     			} , ... (team A members, team B members)
                     		],
                     		"kill_score" : ["team A score", "team B score"],
@@ -537,6 +540,7 @@
                     			"summoner_name" : "name",
                     			"manner_point" : "manner point (integer)",
                     			"tier" : "tier",
+                                        "lane" : "lane",
                     			"recent_result": [
                     				{
                     					"KDA" : "kda(string)",
@@ -556,6 +560,7 @@
                     			"summoner_name" : "name",
                     			"manner_point" : "manner point (integer)",
                     			"tier" : "tier",
+                                        "lane" : "lane",
                     			"recent_result": [
                     				{
                     					"KDA" : "kda(string)",
