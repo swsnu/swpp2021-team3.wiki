@@ -484,6 +484,7 @@
                     		"manner_point" : "manner point (integer)",
                     		"tag" : "manner point (integer)",
                     		"comment" : "comment (string)"
+                    		"tag_pentagon" : "image",
                     	},
                     	"matches": [
                     	{
@@ -538,10 +539,12 @@
                     				{
                     					"KDA" : "kda(string)",
                     					"match_result" : "win or lose(boolean)",
+                    					"tag_pentagon" : "image",
                     				},
                     				{
                     					"KDA" : "kda(string)",
                     					"match_result" : "win or lose(boolean)",
+                    					"tag_pentagon" : "image",
                     				},...
                                 ]
                     		} , 
