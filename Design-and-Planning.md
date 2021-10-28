@@ -14,6 +14,8 @@
     - Backend Framework: Django
     - Database: Mysql
 
+***
+# Backend 
 ## Model
 <img width="522" alt="스크린샷 2021-10-28 오후 4 48 25" src="https://user-images.githubusercontent.com/55074514/139210786-7beddad1-bc6b-4fbf-93d8-01de76356b06.png">
 
@@ -111,14 +113,9 @@ _[Report Related]_
 10. My Reports Page
 * Show all reports that user wrote. \<ReportList/>
 
+### Axios Design
+<img width="680" alt="스크린샷 2021-10-28 오후 8 52 45" src="https://user-images.githubusercontent.com/55074514/139250552-9fbb5ff1-39ca-4451-a928-543c7b162a78.png">
 
-
-
-***
-
-
-
-***
 # Implementation Plan
 ## Feature-task difficulties & sprint
 |Page|Feature|Tasks|Priority|Time(days)|Sprint|Assignees|etc|
@@ -158,9 +155,6 @@ _[Report Related]_
 ||my reports|Get My Report|medium|1|4|윤수||
 |||My Report Logs Pagination|medium|1|4|윤수||
 |||Render `My Reports` Page|medium|1|4|||
-
-### Axios Design
-<img width="680" alt="스크린샷 2021-10-28 오후 8 52 45" src="https://user-images.githubusercontent.com/55074514/139250552-9fbb5ff1-39ca-4451-a928-543c7b162a78.png">
 
 ## Testing Plan
 ### Unit Test
