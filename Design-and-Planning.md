@@ -35,25 +35,25 @@ Above image describes a relation schema diagram for Django models of this servic
 ||MyPage|Get User Info|medium|1|4|미승||
 |||Get my reports|medium|1|4|미승||
 |||Render `MyPage` Page|medium|1|4|||
-|Search|Single search result|Get Summoner Info|medium|3|3|미승||
-|||Get User Recent Match Logs|hard|3|3|미승||
-|||Logs Pagination|hard|3|3|미승||
-|||Get Summoner Manner Info|medium|3|3|미승||
-|||Render `Single Search` Page|medium|3|3|||
-||Multi search result|Get Each User's User Info|high|2|4|미승||
-|||Get Each User's match logs|high|2|4|미승||
-|||Get Each User's Manner Info|high|2|4|미승||
+|Search|Single search result|Get Summoner Info|medium|3|4|미승||
+|||Get User Recent Match Logs|hard|3|4|미승||
+|||Logs Pagination|hard|3|4|미승||
+|||Get Summoner Manner Info|medium|3|4|미승||
+|||Render `Single Search` Page|medium|3|4|||
+||Multi search result|Get Each User's User Info|high|2|4|윤수||
+|||Get Each User's match logs|high|2|4|윤수||
+|||Get Each User's Manner Info|high|2|4|윤수||
 |||Render `Multi Search` Page|high|2|4|||
-|Report|Make a report|`POST`report|high|2|3|미승||
-|||Update Manner Statistics|high|2|3|미승||
+|Report|Make a report|`POST`report|high|2|3|윤수||
+|||Update Manner Statistics|high|2|3|윤수||
 |||Redirect to `My Report` Page|high|2|3|||
 |||Render `Report` Page|medium|1|3|||
-||report match authentication|Get Recent Team players|medium|1|3|미승||
-|||Autenticate the report|medium|1|3|미승||
+||report match authentication|Get Recent Team players|medium|1|3|윤수||
+|||Autenticate the report|medium|1|3|윤수||
 |||Render `Report Authentication` Page|medium|1|3|||
 |||Redirect to `Report` Page|high|2|3|||
-||my reports|Get My Report|medium|1|4|미승||
-|||My Report Logs Pagination|medium|1|4|미승||
+||my reports|Get My Report|medium|1|4|윤수||
+|||My Report Logs Pagination|medium|1|4|윤수||
 |||Render `My Reports` Page|medium|1|4|||
 
 ***
