@@ -26,7 +26,7 @@ Above image describes a relation schema diagram for Django models of this servic
 ***
 # Frontend 
 ## UI Requirements
-
+![wireframe-3](https://user-images.githubusercontent.com/23206392/139249022-651cf0aa-cb20-47cf-b30c-652403322a68.jpg)
 
 ## Front Components
 ### Pages
