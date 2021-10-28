@@ -114,6 +114,16 @@ _[Report Related]_
 10. My Reports Page
 * Show all reports that user wrote. \<ReportList/>
 
+### States of Reducer
+|Reducer|State|Description|
+|:-----:|:-----:|:-----:|
+|User|user|Contains user information|
+|Report|recievedReports|arrays of all recieved reports @ My Page
+||writtingReport|currently writing report @ Report Page
+|MannerPoint|initialMannerPoint|MannerPoint not evaluated by anyone @ Single Search Page, Multi Search Page|
+||AccumulatedMannerPoint|Manner Point value @Single Search Result Page, Multi Search Page|
+
+
 ### Actions of Reducer
 | Reducer | Action | Function |
 | :------------- |:-------------:|:-------------:|
