@@ -42,64 +42,64 @@ Above image describes a relation schema diagram for Django models of this servic
 ### Components
 
 ### Frontend Description
-All pages excluding _[Authorization Related]_ pages described below include Header which includes logo image and text of Gaejosim, ‘My Page’ button and ‘Login’ out button by default.
+All pages excluding _[Authorization Related]_ pages described below include Header which includes logo image and text of Gaejosim, `My Page` button and `Login` out button by default.
 
 _[Authorization Related]_
 1. Login Page
 * Let a user login with his/her own account.
-* If the user clicks the ‘Sign up’ button, redirect to the Sign Up Page.
-* If the user clicks the ‘Find User Info’ button, redirects to the Find User Info Page.
-* If the user writes down ‘ID’ and ‘Password’ inputs and then clicks ‘Login’ button, then it checks authentication with user inputs.
+* If the user clicks the `Sign up` button, redirect to the Sign Up Page.
+* If the user clicks the `Find User Info` button, redirects to the Find User Info Page.
+* If the user writes down ‘ID’ and ‘Password’ inputs and then clicks `Login` button, then it checks authentication with user inputs.
 
 2. Sign Up Page
 * Let user create new account.
 * Only if the user agrees with terms and services of this webpage, user can create new account.
-* If the user fills following inputs appropriately and clicks ‘Sign up’ button, redirect to the Login Page.
+* If the user fills following inputs appropriately and clicks `Sign up` button, redirect to the Login Page.
 
 3. Find User Info Page
 * Let user find userID information with his/her own email
 * Let user find userPassword with his/her own email and userID
-* If the user clicks the ‘Find ID’ button, then server sends email to the user with corresponding userID.
-* If the user clicks the ‘Find Password’ button, then server sends email to the user with corresponding userID and password.
+* If the user clicks the `Find ID` button, then server sends email to the user with corresponding userID.
+* If the user clicks the `Find Password` button, then server sends email to the user with corresponding userID and password.
 
 _[Search Related]_
 
 4. Search Page
 * User can search without login.
-* Let user search other LOL users by writing down summonerID and clicking ‘Searh’ button on the searchBar. (<SearchBar/>)
+* Let user search other LOL users by writing down summonerID and clicking `Searh` button on the searchBar. <SearchBar/>
 
 5. Single Search Result Page
-* Let user search other LOL users by writing down summonerID and clicking ‘Searh’ button on the searchBar. (<SearchBar/>)
-* Show summoner information that the user searched for. Summoner information contains 'summonerName', 'tier', 'mannerPoint', <TagView/> and 'recentGameHistory'. (<CommonSearch/>)
+* Let user search other LOL users by writing down summonerID and clicking `Searh` button on the searchBar. <SearchBar/>
+* Show summoner information that the user searched for. Summoner information contains 'summonerName', 'tier', 'mannerPoint', <TagView/> and 'recentGameHistory'. <CommonSearch/>
 
 6. Multi Search Result Page
-* Let user search other LOL users by writing down summonerID and clicking ‘Searh‘ button on the searchBar. (<SearchBar/>)
-* Show all summoners' information the user searched for. (<MultiSearch/>)
+* Let user search other LOL users by writing down summonerID and clicking `Searh` button on the searchBar. <SearchBar/>
+* Show all summoners' information the user searched for. <MultiSearch/>
 
 _[Report Related]_
 
 7. Report Authentication Page
 * Let user write down or select other summoner who want to report.
 * If user choose one of the summoners name from the dropdown, then it automatically authenticated.
-* If user write down summonerID by himself/herself then user have to click ‘Authentication’ button.
-* When authenticated, then user can clicks ‘Next’ Button, redirects to Report Page.
+* If user write down summonerID by himself/herself then user have to click `Authentication` button.
+* When authenticated, then user can clicks `Next` Button, redirects to Report Page.
 
 8. Report Page
 * Let user evaluate selected summoner's manner point.
 * Let user pick tags that describe selected summoner's behavior. <Tags/>
 * Let user write down comments in detail only if user wants.
-* If user clicks ‘Submit’ button, save report to server and redirects to My Page.
-* If user clicks ‘Cancel’ button, redirects to Search Page.
+* If user clicks `Submit` button, save report to server and redirects to My Page.
+* If user clicks `Cancel` button, redirects to Search Page.
 
 9. My Page
 * Only login user can access My Page.
-* Show all user related information such as 'summonerName', 'email', 'userName', 'MannerPoint'.  (<UserInfo/>)
-* Show all reports the user wrote. (<ReportList/>)
-* Let user delete written reports by clicking ‘Delete’ button.
-* If user clicks ‘Detail’ button, redirects to My Reports Page.
+* Show all user related information such as 'summonerName', 'email', 'userName', 'MannerPoint'. <UserInfo/>
+* Show all reports the user wrote. <ReportList/>
+* Let user delete written reports by clicking `Delete` button.
+* If user clicks `Detail` button, redirects to My Reports Page.
 
 10. My Reports Page
-* Show all reports that user wrote. (<ReportList/>)
+* Show all reports that user wrote. <ReportList/>
 
 
 
