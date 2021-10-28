@@ -62,24 +62,13 @@ Write the purpose of the creation of this PR and the expected change after mergi
 8. Delete the feature branch that will not be used in the future. (Too many active branches might confuse you!)
 
 ## Branch rule
-## Feature Branch
-
-### Format
-`feature/<work-to-do>`
-
+### Feature Branch
 Use descriptive but simple branch names! 😅 
 
-### Workflow
-1. Create a feature branch from the **master** branch.
-2. Do your job related to `<work-to-do>`
-3. Request a review from the teammates. 
-4. After the approval, merge the feature branch to the **master** branch.
-5. Delete the feature branch that will not be used in the future. (Too many active branches might confuse you!)
-
-## Master Branch
+### Master Branch
 - Merge your feature branches into this branch.
 - Here, all the implemented features coalesce.
 - **Do not commit your work directly to the master branch!**
 
-## Deploy Branch
+### Deploy Branch
 - When the service becomes ready to be deployed, make a PR and merge from the master branch to the **deploy branch**.
