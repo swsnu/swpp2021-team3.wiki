@@ -4,7 +4,7 @@
 - 2021-10-30 v1.0 Initial version
 
 ## System Architecture
-<img width="617" alt="스크린샷 2021-10-28 오후 7 21 45" src="https://user-images.githubusercontent.com/55074514/139237583-cf3353da-e122-4b61-a25d-bfaba8f85e86.png">
+<img width="617" alt="스크린샷 2021-10-28 오후 8 06 19" src="https://user-images.githubusercontent.com/55074514/139247189-aec35830-ea47-4261-9701-13364fe2fc98.png">
 
 
 ## Model
