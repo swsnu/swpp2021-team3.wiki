@@ -45,7 +45,7 @@ We can see the detailed information (ex.request and response) in this [page](htt
 ***
 # Frontend 
 ## UI Requirements
-![wireframe-swpp](https://user-images.githubusercontent.com/23206392/139260777-801398a3-44e5-4e95-8438-69da1de2f7a2.jpg)
+![wireframe-swpp-2](https://user-images.githubusercontent.com/23206392/139262583-45604fc9-4ae3-4559-adc9-b39b5b2f1f05.jpg)
 
 ## Front Components
 ### Pages
