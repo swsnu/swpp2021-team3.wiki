@@ -39,7 +39,7 @@ Above image describes a relation schema diagram for Django models of this servic
 |[report](https://github.com/swsnu/swpp2021-team3/wiki/API-Document#11-report---apireport)|`/api/reports/`||O|||
 
 ## Backend Dependency
-<img width="522" alt="스크린샷 2021-10-28 오후 7 18 49" src="https://user-images.githubusercontent.com/55074514/139237077-d44e64ba-584c-4268-bb53-0a4bb5fc684c.png">
+<img width="580" alt="스크린샷 2021-10-28 오후 9 33 56" src="https://user-images.githubusercontent.com/55074514/139255984-ce0f8302-3fe6-4aa7-9b90-6976a2979a92.png">
 
 ***
 # Frontend 
