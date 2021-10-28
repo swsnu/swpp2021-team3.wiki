@@ -22,6 +22,20 @@
 Above image describes a relation schema diagram for Django models of this service. It also shows the fields of each model. Each arrow indicates foreign key constraints and its relationship between two models.
 
 ## **[API Document](https://github.com/swsnu/swpp2021-team3/wiki/API-Document)**
+### Riot API
+We will use Riot Games Official Api([document](https://developer.riotgames.com/apis)) to get in-game data such as summoners and matches.
+
+We are going to use **MATCH-V5** api to get matches data : 
+- `GET /lol/match/v5/matches/{matchId}`
+- `GET /lol/match/v5/matches/by-puuid/{puuid}/ids`
+
+We are going to use **SUMMONER-V4** api to get summoner data :
+- `GET /lol/summoner/v4/summoners/by-name/{summonerName}`
+
+We are going to use **LEAGUE-V4** api to get summoner's detailed information data:
+- `GET /lol/league/v4/entries/by-summoner/{encryptedSummonerId}`
+
+### API Table
 We can see the detailed information (ex.request and response) in this [page](https://github.com/swsnu/swpp2021-team3/wiki/API-Document).
 |Description|API endpoint|GET|POST|PUT|DELETE|
 |:---:|:---:|:---:|:---:|:---:|:---:|
