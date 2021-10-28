@@ -147,40 +147,40 @@ _[Report Related]_
 |Page|Feature|Tasks|Priority|Time(days)|Sprint|Assignees|etc|
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 |User|sign up|`POST` signup|medium|1|3|미승||
-|||Render `Signup` Page|medium|1|3|||
-|||Redirect to `Login` Page|medium|1|3|미승||
+|||Render `Signup` Page|medium|1|4||우진|
+|||Redirect to `Login` Page|medium|1|4|우진||
 ||Login|`POST` login|medium|1|3|미승||
-|||Render `Login` Page|medium|1|3|||
-|||Redirect to `Main` page|medium|1|3|||
+|||Render `Login` Page|medium|1|4|우진||
+|||Redirect to `Search` page|medium|1|4|우진||
 ||Find user info|Find user Id|medium|1|3|미승||
-|||Render Find User Info Page|medium|1|3|||
+|||Render Find User Info Page|medium|1|4|우진||
 |||SMTP setting|hard|1|3|미승||
 |||Find user password|medium|1|3|미승||
 |||Change user password|medium|1|3|미승||
-|||Redirect to `Login` page|medium|1|3|||
+|||Redirect to `Login` page|medium|1|4|우진||
 ||MyPage|Get User Info|medium|1|4|미승||
 |||Get my reports|medium|1|4|미승||
-|||Render `MyPage` Page|medium|1|4|||
+|||Render `MyPage` Page|medium|1|4|우진||
 |Search|Single search result|Get Summoner Info|medium|3|4|미승||
 |||Get User Recent Match Logs|hard|3|4|미승||
 |||Logs Pagination|hard|3|4|미승||
 |||Get Summoner Manner Info|medium|3|4|미승||
-|||Render `Single Search` Page|medium|3|4|||
+|||Render `Single Search` Page|medium|3|4|은채||
 ||Multi search result|Get Each User's User Info|high|2|4|윤수||
 |||Get Each User's match logs|high|2|4|윤수||
 |||Get Each User's Manner Info|high|2|4|윤수||
-|||Render `Multi Search` Page|high|2|4|||
+|||Render `Multi Search` Page|high|2|3|은채||
 |Report|Make a report|`POST`report|high|2|3|윤수||
 |||Update Manner Statistics|high|2|3|윤수||
-|||Redirect to `My Report` Page|high|2|3|||
-|||Render `Report` Page|medium|1|3|||
+|||Redirect to `My Report` Page|high|2|4|은채||
+|||Render `Report` Page|medium|1|4|은채||
 ||report match authentication|Get Recent Team players|medium|1|3|윤수||
 |||Autenticate the report|medium|1|3|윤수||
-|||Render `Report Authentication` Page|medium|1|3|||
-|||Redirect to `Report` Page|high|2|3|||
+|||Render `Report Authentication` Page|medium|1|3|우진||
+|||Redirect to `Report` Page|high|2|3|우진||
 ||my reports|Get My Report|medium|1|4|윤수||
 |||My Report Logs Pagination|medium|1|4|윤수||
-|||Render `My Reports` Page|medium|1|4|||
+|||Render `My Reports` Page|medium|1|4|우진||
 
 ## Testing Plan
 ### Unit Test
