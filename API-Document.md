@@ -678,7 +678,7 @@
                 }
                 ```
                 
-### 11. report  : `/api/report/`
+### 11. report  : `/api/reports/`
    - POST
         - Request
             - header
