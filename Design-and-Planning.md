@@ -147,7 +147,7 @@ _[Report Related]_
 |Page|Feature|Tasks|Priority|Time(days)|Sprint|Assignees|etc|
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 |User|sign up|`POST` signup|medium|1|3|미승||
-|||Render `Signup` Page|medium|1|4||우진|
+|||Render `Signup` Page|medium|1|4|우진||
 |||Redirect to `Login` Page|medium|1|4|우진||
 ||Login|`POST` login|medium|1|3|미승||
 |||Render `Login` Page|medium|1|4|우진||
@@ -160,7 +160,7 @@ _[Report Related]_
 |||Redirect to `Login` page|medium|1|4|우진||
 ||MyPage|Get User Info|medium|1|4|미승||
 |||Get my reports|medium|1|4|미승||
-|||Render `MyPage` Page|medium|1|4|우진||
+|||Render `MyPage` Page|medium|1|4|은채||
 |Search|Single search result|Get Summoner Info|medium|3|4|미승||
 |||Get User Recent Match Logs|hard|3|4|미승||
 |||Logs Pagination|hard|3|4|미승||
@@ -180,7 +180,8 @@ _[Report Related]_
 |||Redirect to `Report` Page|high|2|3|우진||
 ||my reports|Get My Report|medium|1|4|윤수||
 |||My Report Logs Pagination|medium|1|4|윤수||
-|||Render `My Reports` Page|medium|1|4|우진||
+|||Render `My Reports` Page|medium|1|4|은채||
+UX Design and CSS : 우진
 
 ## Testing Plan
 ### Unit Test
