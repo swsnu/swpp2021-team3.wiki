@@ -114,6 +114,21 @@ _[Report Related]_
 10. My Reports Page
 * Show all reports that user wrote. \<ReportList/>
 
+### Actions of Reducer
+| Reducer | Action | Function |
+| :------------- |:-------------:|:-------------:|
+| User | login({id, password}) |Send id/password, and receive current user profile|
+| | logout() |Logout current user|
+||createUser({ id, email, summonerID, password, passwordCheck})|Post information(id, email, summoner, password) of a new registered user to backend DB
+||checkPassword({password, passwordCheck})|Check identity of 'password' and 'passwordCheck'.
+||findUserID(email)|Check if the email of the user exists in backend DB, and if exists, fetch the corresponding user with email.
+||findUserPassword({email, id})|Check the existence of user matching with given email and id, if exists, fetch the corresponding user.
+|Report|getReports()|get a report list
+||createReport()|Create a report
+||deleteReport()|Delete selected report
+||cancelReport()|Cancel submission of a report
+|MannerPoint|evaluateMannerPoint()|Set a manner point value by clicking some point of a graph
+
 ### Axios Design
 <img width="680" alt="스크린샷 2021-10-28 오후 8 52 45" src="https://user-images.githubusercontent.com/55074514/139250552-9fbb5ff1-39ca-4451-a928-543c7b162a78.png">
 
