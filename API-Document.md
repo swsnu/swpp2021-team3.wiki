@@ -1,5 +1,19 @@
 # API DOCS
 
+|Description|API endpoint|GET|POST|PUT|DELETE|
+|:---:|:---:|:---:|:---:|:---:|:---:|
+|sign up|`/api/signup/`||O|||
+|login|`/api/login/`||O|||
+|logout|`/api/logout/`||O|||
+|find id|`/api/forgot/id/`||O|||
+|find password|`/api/forgot/password/`||O|||
+|my page|`/api/me/mypage/`|O||||
+|my reports|`/api/me/reports/`|O||||
+|report delete|`/api/reports/:id/`||||O|
+|search|`/api/search/?type={}&?summoners={}/`|O||||
+|report|`/api/reports/`||O|||
+|report match authentication|`/api/reports/auth/`|O|O|||
+
 ### 1. signup: `/api/signup/`
    - POST
         - Request
