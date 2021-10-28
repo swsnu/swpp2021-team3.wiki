@@ -30,7 +30,7 @@ Above image describes a relation schema diagram for Django models of this servic
 
 ## Front Components
 ### Pages
-<img width="1123" alt="Screen Shot 2021-10-28 at 8 22 51 PM" src="https://user-images.githubusercontent.com/23206392/139246645-4a3e24ab-a149-4c76-8016-7ab439dc231e.png">
+<img width="1348" alt="Screen Shot 2021-10-28 at 8 46 25 PM" src="https://user-images.githubusercontent.com/23206392/139249565-434f66ad-432d-4204-9e9d-9cfea09a0125.png">
 
 ### Components
 <img width="1125" alt="Screen Shot 2021-10-28 at 8 22 24 PM" src="https://user-images.githubusercontent.com/23206392/139246392-c500df52-cf93-4b54-aa1b-ea5faa89d3e5.png">
