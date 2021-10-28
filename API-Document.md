@@ -1,0 +1,714 @@
+# API DOCS
+
+1. signup: `/api/signup/`
+    - POST
+        - Request
+            - body
+                
+                ```json
+                {
+                	"username" : "username(string)",
+                	"email" : "email(string)", 
+                	"summoner_name" : "summoner name(string)",
+                	"password" : "password(password)",
+                }
+                ```
+                
+        - Response `201`
+            - header
+                
+                ```json
+                
+                ```
+                
+            - body
+                
+                ```json
+                {
+                	
+                }
+                ```
+                
+        - Error Case
+            - already existing email: `400` Bad Request
+                
+                ```json
+                {
+                	"error" : "This email already exists."
+                }
+                ```
+                
+            - already existing username: `400` Bad Request
+                
+                ```json
+                {
+                	"error" : "This username already exists."
+                }
+                ```
+                
+            - non-existing summoner name: `400` Bad Request
+                
+                ```json
+                {
+                	"error" : "This summoner name is invalid."
+                }
+                ```
+                
+2. login : `/api/login/`
+    - POST
+        - Request
+            - header
+                
+                ```json
+                {
+                	"X-CSRFToken" : "Token"
+                }
+                ```
+                
+            - body
+                
+                ```json
+                {
+                	"username" : "username(string)",
+                	"password" : "password(password)"
+                }
+                ```
+                
+        - Response `200`
+            - header
+                
+                ```json
+                
+                ```
+                
+            - body
+                
+                ```json
+                {
+                	
+                }
+                ```
+                
+        - Error Case
+            - Not existing account : `400` Bad Request
+                
+                ```json
+                {
+                	"error" : "Such account does not exist."
+                }
+                ```
+                
+            
+3. logout : `/api/logout/`
+    - POST
+        - Request
+            - header
+                
+                ```json
+                {
+                	"X-CSRFToken" : "Token"
+                }
+                ```
+                
+            - body
+                
+                ```json
+                {
+                	
+                }
+                ```
+                
+        - Response `200`
+            - header
+                
+                ```json
+                
+                ```
+                
+            - body
+                
+                ```json
+                {
+                	
+                }
+                ```
+                
+        - Error Case
+            - Not logged in : `400` Bad Request
+                
+                ```json
+                {
+                	"error" : "The user is not logged in."
+                }
+                ```
+                
+            
+4. find id : `/api/forgot/id/`
+    - POST
+        - Request
+            - header
+                
+                ```json
+                {
+                	"X-CSRFToken" : "Token"
+                }
+                ```
+                
+            - body
+                
+                ```json
+                {
+                	"email" : "email address(string)"
+                }
+                ```
+                
+        - Response `200`
+            - header
+                
+                ```json
+                
+                ```
+                
+            - body
+                
+                ```json
+                {
+                	"message" : "Please check mail."
+                }
+                ```
+                
+        - Error Case
+            - Not existing mail : `400` Bad Request
+                
+                ```json
+                {
+                	"error" : "Such mail address is not registered in our service."
+                }
+                ```
+                
+            
+5. find password : `/api/forgot/password/`
+    - POST
+        - Request
+            - header
+                
+                ```json
+                {
+                	"X-CSRFToken" : "Token"
+                }
+                ```
+                
+            - body
+                
+                ```json
+                {
+                	"email" : "email",
+                	"username" : "username",
+                }
+                ```
+                
+        - Response `200`
+            - header
+                
+                ```json
+                
+                ```
+                
+            - body
+                
+                ```json
+                {
+                	"message" : "Please check your email."
+                }
+                ```
+                
+        - Error Case
+            - Not existing email : `400` Bad Request
+                
+                ```json
+                {
+                	"error" : "Such mail address is not registered in our service."
+                }
+                ```
+                
+            - Not existing username : `400` Bad Request
+                
+                ```json
+                {
+                	"error" : "Such username is not registered in our service."
+                }
+                ```
+                
+            - Not correct username or email : `400` Bad Request
+                
+                ```json
+                {
+                	"error" : "Email does not match username"
+                }
+                ```
+                
+            
+6. my page : `/api/me/mypage/`
+    - GET
+        - Request
+            - header
+                
+                ```json
+                {
+                	"X-CSRFToken" : "Token"
+                }
+                ```
+                
+            - body
+                
+                ```json
+                {
+                }
+                ```
+                
+        - Response `200`
+            - header
+                
+                ```json
+                
+                ```
+                
+            - body
+                
+                ```json
+                {
+                	"user" : {
+                		"username" : "username(string)",
+                		"email" : "email(string)",
+                		"summoner_name" : "summoner name (string)",
+                		"manner_point" : "manner point (integer)"
+                	},
+                
+                	"reports" : [
+                		{
+                			"id" : "report id (integer)",
+                			"reported_summoner" : "reported summoner name (string)",
+                			"evaluation" : "evaluation score (integer)",
+                			"tag" : "tags (string)",
+                			"comment" : "comment (string)",
+                		},
+                		{
+                			"id" : "report id (integer)",
+                			"reported_summoner" : "reported summoner name (string)",
+                			"evaluation" : "evaluation score (integer)",
+                			"tag" : "tags (string)",
+                			"comment" : "comment (string)",
+                		},
+                        ...
+                	]
+                }
+                ```
+                
+        - Error Case
+            - Not logged in : `401` Unauthorized
+                
+                ```json
+                {
+                	"error" : "You need to login before accessing my page"
+                }
+                ```
+                
+            - Try to access other's mypage : `400` Bad request
+                - `/api/user/:id/mypage` 같은 형식으로 접근한 경우
+                
+                ```json
+                {
+                	"error" : "You can access only your mypage."
+                }
+                ```
+                
+7. my reports : `/api/me/reports/`
+    - GET
+        - Request
+            - header
+                
+                ```json
+                {
+                	"X-CSRFToken" : "Token"
+                }
+                ```
+                
+            - body
+                
+                ```json
+                {
+                }
+                ```
+                
+        - Response `200`
+            - header
+                
+                ```json
+                
+                ```
+                
+            - body
+                
+                ```json
+                {
+                	"reports" : [
+                		{
+                			"id" : "report id",
+                			"tag" : "tag",
+                			"comment" : "comment",
+                			"reported_summoner" : "reported summoner name",
+                			"evaluation" : "evaluation",
+                		},
+                        {
+                			"id" : "report id",
+                			"tag" : "tag",
+                			"comment" : "comment",
+                			"reported_summoner" : "reported summoner name",
+                			"evaluation" : "evaluation",
+                		}, ...
+                	]
+                }
+                ```
+                
+        - Error Case
+            - Not logged in : `401` Unauthorized
+                
+                ```json
+                {
+                	"error" : "You need to login before accessing my page"
+                }
+                ```
+                
+8. report delete : `/api/reports/:id/`
+    - DELETE
+        - Request
+            - header
+                
+                ```json
+                {
+                	"X-CSRFToken" : "Token"
+                }
+                ```
+                
+            - body
+                
+                ```json
+                {
+                }
+                ```
+                
+        - Response `200`
+            - header
+                
+                ```json
+                
+                ```
+                
+            - body
+                
+                ```json
+                {
+                	"message" : "Your report is deleted"
+                }
+                ```
+                
+        - Error Case
+            - Not existing report : `400` Bad Request
+                
+                ```json
+                {
+                	"error" : "Such report does not exist"
+                }
+                ```
+                
+            - Requesting user is not a writer : `401` Unauthorized
+                
+                ```json
+                {
+                	"error" : "You can delete only your report"
+                }
+                ```
+                
+            
+9. search post : `/api/search/?type={ }&?summoners={}` 
+    - parameter
+        - type : multi/ single
+        - players : (multi) string "player1_name, player2_name, player3_name, player4_name, player5_name" / (single) string "player_name"
+    - GET
+        - Request
+            - header
+                
+                ```json
+                {
+                	"X-CSRFToken" : "Token"
+                }
+                ```
+                
+            - params
+                
+                ```json
+                {
+                	"name" : "summoner name",
+                }
+                ```
+                
+        - Response  `200`
+            - single
+                - header
+                    
+                    ```json
+                    
+                    ```
+                    
+                - body
+                    
+                    ```json
+                    {
+                    	"summoner_name" : "summoner name (string)",
+                    	"manner" : {
+                    		"manner_point" : "manner point (integer)",
+                    		"tag" : "manner point (integer)",
+                    		"comment" : "comment (string)"
+                    	},
+                    	"matches": [
+                    	{
+                    		"match_result" : "A or B (string)",
+                    		"matchers" : [
+                    			"matcher1" : {
+                    				"summoner_name" : "name",
+                    				"tier" : "tier",
+                    				"KDA" : "kda(string)",
+                    			} , ... (team A members, team B members)
+                    		],
+                    		"kill_score" : ["team A score", "team B score"],
+                    		"items" : "items list",
+                    		"rune": "rune list",
+                    		"spell" : "spell list",
+                    	},
+                    	{
+                    		"match_result" : "A or B (string)",
+                    		"matchers" : [
+                    			"matcher1" : {
+                    				"summoner_name" : "name",
+                    				"tier" : "tier",
+                    				"KDA" : "kda(string)",
+                    			} , ... (team A members, team B members)
+                    		],
+                    		"kill_score" : ["team A score", "team B score"],
+                    		"items" : "items list",
+                    		"rune": "rune list",
+                    		"spell" : "spell list",
+                    	},
+                    	...
+                    ]
+                    ```
+                    
+            - multi
+                - header
+                    
+                    ```json
+                    
+                    ```
+                    
+                - body
+                    
+                    ```json
+                    {
+                    	"matchers" : [
+                    		"matcher1" : {
+                    			"summoner_name" : "name",
+                    			"manner_point" : "manner point (integer)",
+                    			"tier" : "tier",
+                    			"recent_result": [
+                    				{
+                    					"KDA" : "kda(string)",
+                    					"match_result" : "win or lose(boolean)",
+                    				},
+                    				{
+                    					"KDA" : "kda(string)",
+                    					"match_result" : "win or lose(boolean)",
+                    				},...
+                                ]
+                    		} , 
+                    		"matcher2" : {
+                    			"summoner_name" : "name",
+                    			"manner_point" : "manner point (integer)",
+                    			"tier" : "tier",
+                    			"recent_result": [
+                    				{
+                    					"KDA" : "kda(string)",
+                    					"match_result" : "win or lose(boolean)",
+                    				},
+                    				{
+                    					"KDA" : "kda(string)",
+                    					"match_result" : "win or lose(boolean)",
+                    				},...
+                                ]
+                    		} , ... (team A members, team B members)
+                    	]
+                    }
+                    ```
+                    
+        - Error Case
+            - Not existing user (for single search only) : `400` Bad Request
+                
+                ```json
+                {
+                	"error" : "Such summoner does not exist."
+                }
+                ```
+                
+10. report authentication : `/api/reports/auth/`
+    - GET
+        - Request
+            - header
+                
+                ```json
+                {
+                	"X-CSRFToken" : "Token"
+                }
+                ```
+                
+        - Response `200`
+            - header
+                
+                ```json
+                
+                ```
+                
+            - body
+                
+                ```json
+                {
+                	"recent_players" : [
+                		"player_name1",
+                		"player_name1",
+                		...
+                	]
+                }
+                ```
+                
+        - Error Case
+            - Not logged in : `401` Unauthorized
+                
+                ```json
+                {
+                	"error" : "User is not logged in."
+                }
+                ```
+                
+    - POST
+        - Request
+            - header
+                
+                ```json
+                {
+                	"X-CSRFToken" : "Token"
+                }
+                ```
+                
+            - body
+                
+                ```json
+                {
+                	"summoner_name" : "summoner name",
+                }
+                ```
+                
+        - Response `200`
+            - header
+                
+                ```json
+                
+                ```
+                
+            - body
+                
+                ```json
+                {
+                	"authenticated" : "True (Boolean)",
+                }
+                ```
+                
+        - Error Case
+            - Not existing summoner : `400` Bad Request
+                
+                ```json
+                {
+                	"error" : "Such summoner does not exist."
+                }
+                ```
+                
+            - Not logged in : `401` Unauthorized
+                
+                ```json
+                {
+                	"error" : "User is not logged in."
+                }
+                ```
+                
+11. report  : `/api/report/`
+    - POST
+        - Request
+            - header
+                
+                ```json
+                {
+                	"X-CSRFToken" : "Token"
+                }
+                ```
+                
+            - body
+                
+                ```json
+                {
+                	"name" : "summoner name",
+                	"evaluation" : "evaluation (integer)",
+                	"tag" : "tag list as string (string)",
+                	"comment" : "comment (string)",
+                }
+                ```
+                
+        - Response `201` Created
+            - header
+                
+                ```json
+                
+                ```
+                
+            - body
+                
+                ```json
+                {
+                		"id" : "report id",
+                		"tag" : "tag(string)",
+                		"comment" : "comment(nullable)",
+                		"reported_summoner" : "reported summoner name",
+                		"evaluation" : "evaluation",
+                }
+                ```
+                
+        - Error Case
+            - Not existing summoner : `400` Bad Request
+                
+                ```json
+                {
+                	"error" : "Such summoner does not exist."
+                }
+                ```
+                
+            - No tag : `400` Bad Request
+                
+                ```json
+                {
+                	"error" : "No tag selected."
+                }
+                ```
+                
+            - Not logged in : `401` Unauthorized
+                
+                ```json
+                {
+                	"error" : "User is not logged in."
+                }
+                ```
