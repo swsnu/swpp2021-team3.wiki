@@ -494,6 +494,7 @@
                     				"summoner_name" : "name",
                     				"tier" : "tier",
                     				"KDA" : "kda(string)",
+                    				"champion" : "champion",
                     			} , ... (team A members, team B members)
                     		],
                     		"kill_score" : ["team A score", "team B score"],
@@ -508,6 +509,7 @@
                     				"summoner_name" : "name",
                     				"tier" : "tier",
                     				"KDA" : "kda(string)",
+                    				"champion" : "champion",
                     			} , ... (team A members, team B members)
                     		],
                     		"kill_score" : ["team A score", "team B score"],
@@ -540,11 +542,13 @@
                     					"KDA" : "kda(string)",
                     					"match_result" : "win or lose(boolean)",
                     					"tag_pentagon" : "image",
+                    					"champion" : "champion",
                     				},
                     				{
                     					"KDA" : "kda(string)",
                     					"match_result" : "win or lose(boolean)",
                     					"tag_pentagon" : "image",
+                    					"champion" : "champion",
                     				},...
                                 ]
                     		} , 
@@ -556,10 +560,14 @@
                     				{
                     					"KDA" : "kda(string)",
                     					"match_result" : "win or lose(boolean)",
+                    					"tag_pentagon" : "image",
+                    					"champion" : "champion",
                     				},
                     				{
                     					"KDA" : "kda(string)",
                     					"match_result" : "win or lose(boolean)",
+                    					"tag_pentagon" : "image",
+                    					"champion" : "champion",
                     				},...
                                 ]
                     		} , ... (team A members, team B members)
