@@ -143,6 +143,9 @@ _[Report Related]_
 |||My Report Logs Pagination|medium|1|4|윤수||
 |||Render `My Reports` Page|medium|1|4|||
 
+### Axios Design
+<img width="680" alt="스크린샷 2021-10-28 오후 8 52 45" src="https://user-images.githubusercontent.com/55074514/139250552-9fbb5ff1-39ca-4451-a928-543c7b162a78.png">
+
 ## Testing Plan
 ### Unit Test
 We force every commit to pass the unit test and to accomplish over 90% coverage.
