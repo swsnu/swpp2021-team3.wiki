@@ -118,7 +118,7 @@ _[Report Related]_
 |Reducer|State|Description|
 |:-----:|:-----:|:-----:|
 |User|user|Contains user information|
-|Report|recievedReports|arrays of all recieved reports @ My Page
+|Report|receivedReports|arrays of all recieved reports @ My Page
 ||writtingReport|currently writing report @ Report Page
 |MannerPoint|initialMannerPoint|MannerPoint not evaluated by anyone @ Single Search Page, Multi Search Page|
 ||AccumulatedMannerPoint|Manner Point value @Single Search Result Page, Multi Search Page|
