@@ -2,17 +2,17 @@
 
 |Description|API endpoint|GET|POST|PUT|DELETE|
 |:---:|:---:|:---:|:---:|:---:|:---:|
-|sign up|`/api/signup/`||O|||
-|login|`/api/login/`||O|||
-|logout|`/api/logout/`||O|||
-|find id|`/api/forgot/id/`||O|||
-|find password|`/api/forgot/password/`||O|||
-|my page|`/api/me/mypage/`|O||||
-|my reports|`/api/me/reports/`|O||||
-|report delete|`/api/reports/:id/`||||O|
-|search|`/api/search/?type={}&?summoners={}/`|O||||
-|report|`/api/reports/`||O|||
-|report match authentication|`/api/reports/auth/`|O|O|||
+|[sign up](https://github.com/swsnu/swpp2021-team3/wiki/API-Document#1-signup-apisignup)|`/api/signup/`||O|||
+|[login](https://github.com/swsnu/swpp2021-team3/wiki/API-Document#2-login--apilogin)|`/api/login/`||O|||
+|[logout](https://github.com/swsnu/swpp2021-team3/wiki/API-Document#3-logout--apilogout)|`/api/logout/`||O|||
+|[find id](https://github.com/swsnu/swpp2021-team3/wiki/API-Document#4-find-id--apiforgotid)|`/api/forgot/id/`||O|||
+|[find password](https://github.com/swsnu/swpp2021-team3/wiki/API-Document#5-find-password--apiforgotpassword)|`/api/forgot/password/`||O|||
+|[my page](https://github.com/swsnu/swpp2021-team3/wiki/API-Document#6-my-page--apimemypage)|`/api/me/mypage/`|O||||
+|[my reports](https://github.com/swsnu/swpp2021-team3/wiki/API-Document#7-my-reports--apimereports)|`/api/me/reports/`|O||||
+|[report delete](https://github.com/swsnu/swpp2021-team3/wiki/API-Document#8-report-delete--apireportsid)|`/api/reports/:id/`||||O|
+|[search](https://github.com/swsnu/swpp2021-team3/wiki/API-Document#9-search-post--apisearchtype-summoners)|`/api/search/?type={}&?summoners={}/`|O||||
+|[report match authentication](https://github.com/swsnu/swpp2021-team3/wiki/API-Document#10-report-authentication--apireportsauth)|`/api/reports/`||O|||
+|[report](https://github.com/swsnu/swpp2021-team3/wiki/API-Document#11-report---apireport)|`/api/reports/auth/`|O|O|||
 
 ### 1. signup: `/api/signup/`
    - POST
