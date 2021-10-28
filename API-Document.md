@@ -1,6 +1,6 @@
 # API DOCS
 
-1. signup: `/api/signup/`
+### 1. signup: `/api/signup/`
     - POST
         - Request
             - body
@@ -54,7 +54,7 @@
                 }
                 ```
                 
-2. login : `/api/login/`
+### 2. login : `/api/login/`
     - POST
         - Request
             - header
@@ -99,7 +99,7 @@
                 ```
                 
             
-3. logout : `/api/logout/`
+### 3. logout : `/api/logout/`
     - POST
         - Request
             - header
@@ -143,7 +143,7 @@
                 ```
                 
             
-4. find id : `/api/forgot/id/`
+### 4. find id : `/api/forgot/id/`
     - POST
         - Request
             - header
@@ -187,7 +187,7 @@
                 ```
                 
             
-5. find password : `/api/forgot/password/`
+### 5. find password : `/api/forgot/password/`
     - POST
         - Request
             - header
@@ -248,7 +248,7 @@
                 ```
                 
             
-6. my page : `/api/me/mypage/`
+### 6. my page : `/api/me/mypage/`
     - GET
         - Request
             - header
@@ -322,7 +322,7 @@
                 }
                 ```
                 
-7. my reports : `/api/me/reports/`
+### 7. my reports : `/api/me/reports/`
     - GET
         - Request
             - header
@@ -379,7 +379,7 @@
                 }
                 ```
                 
-8. report delete : `/api/reports/:id/`
+### 8. report delete : `/api/reports/:id/`
     - DELETE
         - Request
             - header
@@ -430,7 +430,7 @@
                 ```
                 
             
-9. search post : `/api/search/?type={ }&?summoners={}` 
+### 9. search post : `/api/search/?type={ }&?summoners={}` 
     - parameter
         - type : multi/ single
         - players : (multi) string "player1_name, player2_name, player3_name, player4_name, player5_name" / (single) string "player_name"
@@ -558,7 +558,7 @@
                 }
                 ```
                 
-10. report authentication : `/api/reports/auth/`
+### 10. report authentication : `/api/reports/auth/`
     - GET
         - Request
             - header
@@ -647,7 +647,7 @@
                 }
                 ```
                 
-11. report  : `/api/report/`
+### 11. report  : `/api/report/`
     - POST
         - Request
             - header
