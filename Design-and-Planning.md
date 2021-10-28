@@ -22,6 +22,7 @@
 Above image describes a relation schema diagram for Django models of this service. It also shows the fields of each model. Each arrow indicates foreign key constraints and its relationship between two models.
 
 ## **[API Document](https://github.com/swsnu/swpp2021-team3/wiki/API-Document)**
+We can see the detailed information (ex.request and response) in this [page](https://github.com/swsnu/swpp2021-team3/wiki/API-Document).
 |Description|API endpoint|GET|POST|PUT|DELETE|
 |:---:|:---:|:---:|:---:|:---:|:---:|
 |[sign up](https://github.com/swsnu/swpp2021-team3/wiki/API-Document#1-signup-apisignup)|`/api/signup/`||O|||
