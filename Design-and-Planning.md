@@ -66,15 +66,15 @@ _[Search Related]_
 
 4. Search Page
 * User can search without login.
-* Let user search other LOL users by writing down summonerID and clicking `Searh` button on the searchBar. <SearchBar/>
+* Let user search other LOL users by writing down summonerID and clicking `Searh` button on the searchBar. \<SearchBar/>
 
 5. Single Search Result Page
-* Let user search other LOL users by writing down summonerID and clicking `Searh` button on the searchBar. <SearchBar/>
-* Show summoner information that the user searched for. Summoner information contains 'summonerName', 'tier', 'mannerPoint', <TagView/> and 'recentGameHistory'. <CommonSearch/>
+* Let user search other LOL users by writing down summonerID and clicking `Searh` button on the searchBar. \<SearchBar/>
+* Show summoner information that the user searched for. Summoner information contains 'summonerName', 'tier', 'mannerPoint', \<TagView/> and 'recentGameHistory'. \<CommonSearch/>
 
 6. Multi Search Result Page
-* Let user search other LOL users by writing down summonerID and clicking `Searh` button on the searchBar. <SearchBar/>
-* Show all summoners' information the user searched for. <MultiSearch/>
+* Let user search other LOL users by writing down summonerID and clicking `Searh` button on the searchBar. \<SearchBar/>
+* Show all summoners' information the user searched for. \<MultiSearch/>
 
 _[Report Related]_
 
@@ -86,20 +86,20 @@ _[Report Related]_
 
 8. Report Page
 * Let user evaluate selected summoner's manner point.
-* Let user pick tags that describe selected summoner's behavior. <Tags/>
+* Let user pick tags that describe selected summoner's behavior. \<Tags/>
 * Let user write down comments in detail only if user wants.
 * If user clicks `Submit` button, save report to server and redirects to My Page.
 * If user clicks `Cancel` button, redirects to Search Page.
 
 9. My Page
 * Only login user can access My Page.
-* Show all user related information such as 'summonerName', 'email', 'userName', 'MannerPoint'. <UserInfo/>
-* Show all reports the user wrote. <ReportList/>
+* Show all user related information such as 'summonerName', 'email', 'userName', 'MannerPoint'. \<UserInfo/>
+* Show all reports the user wrote. \<ReportList/>
 * Let user delete written reports by clicking `Delete` button.
 * If user clicks `Detail` button, redirects to My Reports Page.
 
 10. My Reports Page
-* Show all reports that user wrote. <ReportList/>
+* Show all reports that user wrote. \<ReportList/>
 
 
 
