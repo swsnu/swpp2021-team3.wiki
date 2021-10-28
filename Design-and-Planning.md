@@ -19,6 +19,21 @@
 Above image describes a relation schema diagram for Django models of this service. It also shows the fields of each model. Each arrow indicates foreign key constraints and its relationship between two models.
 
 ## **[API Document](https://github.com/swsnu/swpp2021-team3/wiki/API-Document)**
+|Description|API endpoint|GET|POST|PUT|DELETE|
+|:---:|:---:|:---:|:---:|:---:|:---:|
+|[sign up](https://github.com/swsnu/swpp2021-team3/wiki/API-Document#1-signup-apisignup)|`/api/signup/`||O|||
+|[login](https://github.com/swsnu/swpp2021-team3/wiki/API-Document#2-login--apilogin)|`/api/login/`||O|||
+|[logout](https://github.com/swsnu/swpp2021-team3/wiki/API-Document#3-logout--apilogout)|`/api/logout/`||O|||
+|[find id](https://github.com/swsnu/swpp2021-team3/wiki/API-Document#4-find-id--apiforgotid)|`/api/forgot/id/`||O|||
+|[find password](https://github.com/swsnu/swpp2021-team3/wiki/API-Document#5-find-password--apiforgotpassword)|`/api/forgot/password/`||O|||
+|[change password](https://github.com/swsnu/swpp2021-team3/wiki/API-Document#5-find-password--apiforgotpassword)|`/api/change/password/`|||O||
+|[my page](https://github.com/swsnu/swpp2021-team3/wiki/API-Document#6-my-page--apimemypage)|`/api/me/mypage/`|O||||
+|[my reports](https://github.com/swsnu/swpp2021-team3/wiki/API-Document#7-my-reports--apimereports)|`/api/me/reports/`|O||||
+|[report delete](https://github.com/swsnu/swpp2021-team3/wiki/API-Document#8-report-delete--apireportsid)|`/api/reports/:id/`||||O|
+|[search](https://github.com/swsnu/swpp2021-team3/wiki/API-Document#9-search-post--apisearchtype-summoners)|`/api/search/?type={}&?summoners={}`|O||||
+|[statistics](https://github.com/swsnu/swpp2021-team3/wiki/API-Document#5-find-password--apiforgotpassword)|`/api/statistics/`||O|||
+|[report match authentication](https://github.com/swsnu/swpp2021-team3/wiki/API-Document#10-report-authentication--apireportsauth)|`/api/reports/auth/`|O|O|||
+|[report](https://github.com/swsnu/swpp2021-team3/wiki/API-Document#11-report---apireport)|`/api/reports/`||O|||
 
 ## Backend Dependency
 <img width="522" alt="스크린샷 2021-10-28 오후 7 18 49" src="https://user-images.githubusercontent.com/55074514/139237077-d44e64ba-584c-4268-bb53-0a4bb5fc684c.png">
