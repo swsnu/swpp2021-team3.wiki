@@ -1,5 +1,4 @@
-# API DOCS
-
+# API Table
 |Description|API endpoint|GET|POST|PUT|DELETE|
 |:---:|:---:|:---:|:---:|:---:|:---:|
 |[sign up](https://github.com/swsnu/swpp2021-team3/wiki/API-Document#1-signup-apisignup)|`/api/signup/`||O|||
@@ -13,6 +12,8 @@
 |[search](https://github.com/swsnu/swpp2021-team3/wiki/API-Document#9-search-post--apisearchtype-summoners)|`/api/search/?type={}&?summoners={}/`|O||||
 |[report match authentication](https://github.com/swsnu/swpp2021-team3/wiki/API-Document#10-report-authentication--apireportsauth)|`/api/reports/`||O|||
 |[report](https://github.com/swsnu/swpp2021-team3/wiki/API-Document#11-report---apireport)|`/api/reports/auth/`|O|O|||
+
+# API Details
 
 ### 1. signup: `/api/signup/`
    - POST
