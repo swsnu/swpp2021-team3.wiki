@@ -20,16 +20,41 @@ Above image describes a relation schema diagram for Django models of this servic
 ## Feature-task difficulties & sprint
 |Page|Feature|Tasks|Priority|Time(days)|Sprint|Assignees|etc|
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-|User|sign up||medium|1|3|미승||
-||Login||medium|1|3|미승||
-||Find user info|find id|medium|1|3|미승||
-|||find password|medium|1|3|미승||
-||MyPage||medium|1|4|미승||
-|Search|Single search result||high|3|3|미승||
-||Multi search result||high|2|4|미승||
-|Report|make a report||high|2|3|미승||
-||report match authentication||medium|1|3|미승||
-||my reports||medium|1|4|미승||
+|User|sign up|`POST` signup|medium|1|3|미승||
+|||Render `Signup` Page|medium|1|3|||
+|||Redirect to `Login` Page|medium|1|3|미승||
+||Login|`POST` login|medium|1|3|미승||
+|||Render `Login` Page|medium|1|3|||
+|||Redirect to `Main` page|medium|1|3|||
+||Find user info|Find user Id|medium|1|3|미승||
+|||Render Find User Info Page|medium|1|3|||
+|||SMTP setting|hard|1|3|미승||
+|||Find user password|medium|1|3|미승||
+|||Change user password|medium|1|3|미승||
+|||Redirect to `Login` page|medium|1|3|||
+||MyPage|Get User Info|medium|1|4|미승||
+|||Get my reports|medium|1|4|미승||
+|||Render `MyPage` Page|medium|1|4|||
+|Search|Single search result|Get Summoner Info|medium|3|3|미승||
+|||Get User Recent Match Logs|hard|3|3|미승||
+|||Logs Pagination|hard|3|3|미승||
+|||Get Summoner Manner Info|medium|3|3|미승||
+|||Render `Single Search` Page|medium|3|3|||
+||Multi search result|Get Each User's User Info|high|2|4|미승||
+|||Get Each User's match logs|high|2|4|미승||
+|||Get Each User's Manner Info|high|2|4|미승||
+|||Render `Multi Search` Page|high|2|4|||
+|Report|Make a report|`POST`report|high|2|3|미승||
+|||Update Manner Statistics|high|2|3|미승||
+|||Redirect to `My Report` Page|high|2|3|||
+|||Render `Report` Page|medium|1|3|||
+||report match authentication|Get Recent Team players|medium|1|3|미승||
+|||Autenticate the report|medium|1|3|미승||
+|||Render `Report Authentication` Page|medium|1|3|||
+|||Redirect to `Report` Page|high|2|3|||
+||my reports|Get My Report|medium|1|4|미승||
+|||My Report Logs Pagination|medium|1|4|미승||
+|||Render `My Reports` Page|medium|1|4|||
 
 ***
 # Frontend 
