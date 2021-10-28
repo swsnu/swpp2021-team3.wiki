@@ -77,6 +77,7 @@ _[Search Related]_
 * Show all summoners' information the user searched for. (<MultiSearch/>)
 
 _[Report Related]_
+
 7. Report Authentication Page
 * Let user write down or select other summoner who want to report.
 * If user choose one of the summoners name from the dropdown, then it automatically authenticated.
