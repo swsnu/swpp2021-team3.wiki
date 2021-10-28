@@ -7,11 +7,11 @@
 <img width="617" alt="스크린샷 2021-10-28 오후 8 06 19" src="https://user-images.githubusercontent.com/55074514/139247189-aec35830-ea47-4261-9701-13364fe2fc98.png">
 
 - Frontend
- - Frontend Library: React.js
- - State Management Tool: Redux
+    - Frontend Library: React.js
+    - State Management Tool: Redux
 - Backend
- - Backend Framework: Django
- - Database: Mysql
+    - Backend Framework: Django
+    - Database: Mysql
 
 ## Model
 <img width="522" alt="스크린샷 2021-10-28 오후 4 48 25" src="https://user-images.githubusercontent.com/55074514/139210786-7beddad1-bc6b-4fbf-93d8-01de76356b06.png">
