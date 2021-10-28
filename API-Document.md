@@ -6,10 +6,12 @@
 |[logout](https://github.com/swsnu/swpp2021-team3/wiki/API-Document#3-logout--apilogout)|`/api/logout/`||O|||
 |[find id](https://github.com/swsnu/swpp2021-team3/wiki/API-Document#4-find-id--apiforgotid)|`/api/forgot/id/`||O|||
 |[find password](https://github.com/swsnu/swpp2021-team3/wiki/API-Document#5-find-password--apiforgotpassword)|`/api/forgot/password/`||O|||
+|[change password](https://github.com/swsnu/swpp2021-team3/wiki/API-Document#5-find-password--apiforgotpassword)|`/api/change/password/`|||O||
 |[my page](https://github.com/swsnu/swpp2021-team3/wiki/API-Document#6-my-page--apimemypage)|`/api/me/mypage/`|O||||
 |[my reports](https://github.com/swsnu/swpp2021-team3/wiki/API-Document#7-my-reports--apimereports)|`/api/me/reports/`|O||||
 |[report delete](https://github.com/swsnu/swpp2021-team3/wiki/API-Document#8-report-delete--apireportsid)|`/api/reports/:id/`||||O|
 |[search](https://github.com/swsnu/swpp2021-team3/wiki/API-Document#9-search-post--apisearchtype-summoners)|`/api/search/?type={}&?summoners={}`|O||||
+|[statistics](https://github.com/swsnu/swpp2021-team3/wiki/API-Document#5-find-password--apiforgotpassword)|`/api/statistics/`||O|||
 |[report match authentication](https://github.com/swsnu/swpp2021-team3/wiki/API-Document#10-report-authentication--apireportsauth)|`/api/reports/auth/`|O|O|||
 |[report](https://github.com/swsnu/swpp2021-team3/wiki/API-Document#11-report---apireport)|`/api/reports/`||O|||
 
@@ -26,6 +28,8 @@
                 	"email" : "email(string)", 
                 	"summoner_name" : "summoner name(string)",
                 	"password" : "password(password)",
+                	"password_confirm" : "password confirm(password)",
+
                 }
                 ```
                 
@@ -261,9 +265,61 @@
                 	"error" : "Email does not match username"
                 }
                 ```
+
+### 6. change password : `/api/change/password/`
+   - PUT
+        - Request
+            - header
+                
+                ```json
+                {
+                	"X-CSRFToken" : "Token"
+                }
+                ```
+                
+            - body
+                
+                ```json
+                {
+                	"old_password" : "old_password",
+                	"new_password" : "new_password",
+                	"password_confirm" : "password_confirm",
+                }
+                ```
+                
+        - Response `200`
+            - header
+                
+                ```json
+                
+                ```
+                
+            - body
+                
+                ```json
+                {
+                	"message" : "You password is changed."
+                }
+                ```
+                
+        - Error Case
+            - Password confirm is not correct: `400` Bad Request
+                
+                ```json
+                {
+                	"error" : "Please enter password confirm correctly"
+                }
+                ```
+           - Not logged in : `401` Unauthorized
+                
+                ```json
+                {
+                	"error" : "You need to login before accessing my page"
+                }
+                ```
                 
             
-### 6. my page : `/api/me/mypage/`
+### 7. my page : `/api/me/mypage/`
    - GET
         - Request
             - header
@@ -337,7 +393,7 @@
                 }
                 ```
                 
-### 7. my reports : `/api/me/reports/`
+### 8. my reports : `/api/me/reports/`
    - GET
         - Request
             - header
@@ -394,7 +450,7 @@
                 }
                 ```
                 
-### 8. report delete : `/api/reports/:id/`
+### 9. report delete : `/api/reports/:id/`
    - DELETE
         - Request
             - header
@@ -445,7 +501,7 @@
                 ```
                 
             
-### 9. search post : `/api/search/?type={ }&?summoners={}` 
+### 10. search post : `/api/search/?type={ }&?summoners={}` 
    - parameter
         - type : multi/ single
         - players : (multi) string "player1_name, player2_name, player3_name, player4_name, player5_name" / (single) string "player_name"
@@ -589,7 +645,7 @@
                 }
                 ```
                 
-### 10. report authentication : `/api/reports/auth/`
+### 11. report authentication : `/api/reports/auth/`
    - GET
         - Request
             - header
@@ -678,7 +734,7 @@
                 }
                 ```
                 
-### 11. report  : `/api/reports/`
+### 12. report  : `/api/reports/`
    - POST
         - Request
             - header
@@ -743,3 +799,41 @@
                 	"error" : "User is not logged in."
                 }
                 ```
+
+### 13. statistics  : `/api/statistics/`
+   - GET
+        - Request
+            - header
+                
+                ```json
+                {
+                	"X-CSRFToken" : "Token"
+                }
+                ```
+                
+            - body
+                
+                ```json
+                {
+               
+                }
+                ```
+                
+        - Response `200` Created
+            - header
+                
+                ```json
+                
+                ```
+                
+            - body
+                
+                ```json
+                {
+                		"accumulated_reports" : 100,
+                                "today_reports" : 5
+                }
+                ```
+                
+      
+
