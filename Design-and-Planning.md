@@ -22,13 +22,12 @@ Above image describes a relation schema diagram for Django models of this servic
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 |User|sign up||medium|1|3|미승||
 ||Login||medium|1|3|미승||
-||Find user info||medium|1|3|미승||
+||Find user info|find id|medium|1|3|미승||
+|||find password|medium|1|3|미승||
 ||MyPage||medium|1|4|미승||
-|Search|Single search result||medium|1|3|미승||
-||search||medium|1|4|미승||
-||search||medium|1|4|미승||
-||Multi search result||high|1|4|미승||
-|Report|make a report||medium|1|3|미승||
+|Search|Single search result||high|3|3|미승||
+||Multi search result||high|2|4|미승||
+|Report|make a report||high|2|3|미승||
 ||report match authentication||medium|1|3|미승||
 ||my reports||medium|1|4|미승||
 
