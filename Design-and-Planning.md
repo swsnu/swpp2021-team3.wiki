@@ -59,7 +59,7 @@ We can see the detailed information (ex.request and response) in this [page](htt
 ***
 # Frontend 
 ## UI Requirements
-![wireframe-swpp-2](https://user-images.githubusercontent.com/23206392/139262583-45604fc9-4ae3-4559-adc9-b39b5b2f1f05.jpg)
+![wireframe-swpp-3](https://user-images.githubusercontent.com/23206392/139385113-ee9189f7-a3c5-4823-ba4f-fa353a48930b.jpg)
 
 ## Front Components
 ### Pages
