@@ -63,10 +63,10 @@ We can see the detailed information (ex.request and response) in this [page](htt
 
 ## Front Components
 ### Pages
-<img width="1348" alt="Screen Shot 2021-10-28 at 8 46 25 PM" src="https://user-images.githubusercontent.com/23206392/139249565-434f66ad-432d-4204-9e9d-9cfea09a0125.png">
+<img width="1134" alt="Screen Shot 2021-10-29 at 3 32 18 PM" src="https://user-images.githubusercontent.com/23206392/139387153-e9e376c4-1582-4c31-baaa-91f4a97d55fa.png">
 
 ### Components
-<img width="1125" alt="Screen Shot 2021-10-28 at 8 22 24 PM" src="https://user-images.githubusercontent.com/23206392/139246392-c500df52-cf93-4b54-aa1b-ea5faa89d3e5.png">
+<img width="1181" alt="Screen Shot 2021-10-29 at 3 31 50 PM" src="https://user-images.githubusercontent.com/23206392/139387082-52888625-cc03-41bc-85bb-212af804f145.png">
 
 ### Frontend Description
 All pages excluding _[Authorization Related]_ pages described below include Header which includes logo image and text of Gaejosim, `My Page` button and `Login` out button by default.
