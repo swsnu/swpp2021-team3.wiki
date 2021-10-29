@@ -114,6 +114,7 @@ _[Report Related]_
 8. Report Page
 * Let user evaluate selected summoner's manner point.
 * Let user pick tags that describe selected summoner's behavior. \<Tags/>
+(tags example - #abusing #dogging #intentionally_ruining_the_game #cursing #throwing)
 * Let user write down comments in detail only if user wants.
 * If user clicks `Submit` button, save report to server and redirects to My Page.
 * If user clicks `Cancel` button, redirects to Search Page.
