@@ -93,14 +93,14 @@ _[Search Related]_
 
 4. Search Page
 * User can search without login.
-* Let user search other LOL users by writing down summonerID and clicking `Searh` button on the searchBar. \<SearchBar/>
+* Let user search other LOL users by writing down summonerID and clicking `Search` button on the searchBar. \<SearchBar/>
 
 5. Single Search Result Page
-* Let user search other LOL users by writing down summonerID and clicking `Searh` button on the searchBar. \<SearchBar/>
+* Let user search other LOL users by writing down summonerID and clicking `Search` button on the searchBar. \<SearchBar/>
 * Show summoner information that the user searched for. Summoner information contains 'summonerName', 'tier', 'mannerPoint', \<TagView/> and 'recentGameHistory'. \<CommonSearch/>
 
 6. Multi Search Result Page
-* Let user search other LOL users by writing down summonerID and clicking `Searh` button on the searchBar. \<SearchBar/>
+* Let user search other LOL users by writing down summonerID and clicking `Search` button on the searchBar. \<SearchBar/>
 * Show all summoners' information the user searched for. \<MultiSearch/>
 
 _[Report Related]_
