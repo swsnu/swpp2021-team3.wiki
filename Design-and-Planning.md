@@ -86,8 +86,8 @@ _[Authorization Related]_
 3. Find User Info Page
 * Let user find userID information with his/her own email
 * Let user find userPassword with his/her own email and userID
-* If the user clicks the `Find ID` button, then server sends email to the user with corresponding userID.
-* If the user clicks the `Find Password` button, then server sends email to the user with corresponding userID and password.
+* If the user clicks the `Find ID` button, and inputs his/her email then server sends email to the user with corresponding userID.
+* If the user clicks the `Find Password` button, and inputs his/her email and userID then server sends email to the user with corresponding user password.
 
 _[Search Related]_
 
@@ -127,6 +127,8 @@ _[Report Related]_
 
 10. My Reports Page
 * Show all reports that user wrote. \<ReportList/>
+* Let user delete written reports by clicking `Delete` button.
+
 
 ### States of Reducer
 |Reducer|State|Description|
@@ -163,7 +165,7 @@ _[Report Related]_
 |User|sign up|`POST` signup|medium|1|3|미승||
 |||Render `Signup` Page|medium|1|4|우진||
 |||Redirect to `Login` Page|medium|1|4|우진||
-||Login|`POST` login|medium|1|3|미승||
+||Login|`POST` login|medium|1|3|윤수||
 |||Render `Login` Page|medium|1|4|우진||
 |||Redirect to `Search` page|medium|1|4|우진||
 ||Find user info|Find user Id|medium|1|3|미승||
@@ -188,8 +190,8 @@ _[Report Related]_
 |||Update Manner Statistics|high|2|3|윤수||
 |||Redirect to `My Report` Page|high|2|4|은채||
 |||Render `Report` Page|medium|1|4|은채||
-||report match authentication|Get Recent Team players|medium|1|3|윤수||
-|||Autenticate the report|medium|1|3|윤수||
+||report match authentication|Get Recent Team players|medium|1|3|미승||
+|||Autenticate the report|medium|1|3|미승||
 |||Render `Report Authentication` Page|medium|1|3|우진||
 |||Redirect to `Report` Page|high|2|3|우진||
 ||my reports|Get My Report|medium|1|4|윤수||
