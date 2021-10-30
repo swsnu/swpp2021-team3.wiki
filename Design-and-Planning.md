@@ -211,6 +211,10 @@ All APIs should be tested completely.
 - Django: Python unit test
 - React: Jest, Enzyme
 
+**Functional Test will be performed at Sprint 4**
+
 ### Acceptance & Integrity Testing
 - Integrity Test: Travis CI
 - Acceptance Test: Cucumber
+
+**Acceptance & Integrity Test will be performed at Sprint 5**
