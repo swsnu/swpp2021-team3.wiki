@@ -43,7 +43,7 @@
                 
                 ```json
                 {
-                	
+                     "message" : "User is created!"
                 }
                 ```
                 
@@ -69,6 +69,13 @@
                 ```json
                 {
                 	"error" : "This summoner name is invalid."
+                }
+                ```
+            - already existing summoner name: `400` Bad Request
+                
+                ```json
+                {
+                	"error" : "This summoner is already registered in our service."
                 }
                 ```
                 
