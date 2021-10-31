@@ -28,7 +28,6 @@
                 	"email" : "email(string)", 
                 	"summoner_name" : "summoner name(string)",
                 	"password" : "password(password)",
-                	"password_confirm" : "password confirm(password)",
 
                 }
                 ```
