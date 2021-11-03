@@ -601,46 +601,52 @@
                     ```json
                     {
                     	"matchers" : [
-                    		"matcher1" : {
+                    		{
                     			"summoner_name" : "name",
                     			"manner_point" : "manner point (integer)",
-                    			"tier" : "tier",
-                                        "lane" : "lane",
+                    			"tag_pentagon" : [tag1, tag2, tag3, tag4, tag5],
+                    			"tier" : {"tier" : "tier", "rank" : "rank"},
                     			"recent_result": [
                     				{
-                    					"KDA" : "kda(string)",
-                    					"match_result" : "win or lose(boolean)",
-                    					"tag_pentagon" : "image",
-                    					"champion" : "champion",
+                    					"kills" : "kills(string)",
+                    					"deaths" : "deaths(string)",
+                    					"assists" : "assists(string)",
+                    					"win" : "win or lose(boolean)",
+                    					"champion_id" : "champion_id",
+                    					"lane" : "lane"
                     				},
                     				{
-                    					"KDA" : "kda(string)",
-                    					"match_result" : "win or lose(boolean)",
-                    					"tag_pentagon" : "image",
-                    					"champion" : "champion",
+                    					"kills" : "kills(string)",
+                    					"deaths" : "deaths(string)",
+                    					"assists" : "assists(string)",
+                    					"win" : "win or lose(boolean)",
+                    					"champion_id" : "champion_id",
+                    					"lane" : "lane"
                     				},...
-                                ]
-                    		} , 
-                    		"matcher2" : {
+                    		}, 
+                    		{
                     			"summoner_name" : "name",
                     			"manner_point" : "manner point (integer)",
-                    			"tier" : "tier",
-                                        "lane" : "lane",
+                    			"tag_pentagon" : [tag1, tag2, tag3, tag4, tag5],
+                    			"tier" : {"tier" : "tier", "rank" : "rank"},
                     			"recent_result": [
                     				{
-                    					"KDA" : "kda(string)",
-                    					"match_result" : "win or lose(boolean)",
-                    					"tag_pentagon" : "image",
-                    					"champion" : "champion",
+                    					"kills" : "kills(string)",
+                    					"deaths" : "deaths(string)",
+                    					"assists" : "assists(string)",
+                    					"win" : "win or lose(boolean)",
+                    					"champion_id" : "champion_id",
+                    					"lane" : "lane"
                     				},
                     				{
-                    					"KDA" : "kda(string)",
-                    					"match_result" : "win or lose(boolean)",
-                    					"tag_pentagon" : "image",
-                    					"champion" : "champion",
+                    					"kills" : "kills(string)",
+                    					"deaths" : "deaths(string)",
+                    					"assists" : "assists(string)",
+                    					"win" : "win or lose(boolean)",
+                    					"champion_id" : "champion_id",
+                    					"lane" : "lane"
                     				},...
-                                ]
-                    		} , ... (team A members, team B members)
+                    		}, ... (team A members, team B members)
                     	]
                     }
                     ```
