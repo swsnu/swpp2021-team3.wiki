@@ -1,3 +1,6 @@
+## Document Revision History
+- 2021-10-30 v1.0 Initial version
+- 2021-11-03 v1.1 report authentication : remove unnecessary error handling
 # API Table
 |Description|API endpoint|GET|POST|PUT|DELETE|
 |:---:|:---:|:---:|:---:|:---:|:---:|
@@ -724,13 +727,6 @@
                 ```
                 
         - Error Case
-            - Not existing summoner : `400` Bad Request
-                
-                ```json
-                {
-                	"error" : "Such summoner does not exist."
-                }
-                ```
                 
             - Not logged in : `401` Unauthorized
                 
