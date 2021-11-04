@@ -2,6 +2,7 @@
 
 ## Document Revision History
 - 2021-10-30 v1.0 Initial version
+- 2021-11-04 v1.1 Remove match_id field in Report Model
 
 ## System Architecture
 <img width="617" alt="스크린샷 2021-10-28 오후 8 06 19" src="https://user-images.githubusercontent.com/55074514/139247189-aec35830-ea47-4261-9701-13364fe2fc98.png">
@@ -17,7 +18,7 @@
 ***
 # Backend 
 ## Model
-<img width="522" alt="스크린샷 2021-10-28 오후 4 48 25" src="https://user-images.githubusercontent.com/55074514/139210786-7beddad1-bc6b-4fbf-93d8-01de76356b06.png">
+<img width="539" alt="스크린샷 2021-11-04 오후 2 19 42" src="https://user-images.githubusercontent.com/55074514/140262091-1ddbcd2e-3dde-44ae-a8e6-8bb5ec9a4d76.png">
 
 Above image describes a relation schema diagram for Django models of this service. It also shows the fields of each model. Each arrow indicates foreign key constraints and its relationship between two models.
 
