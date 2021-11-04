@@ -776,7 +776,7 @@
                 ```json
                 {
                 		"id" : "report id",
-                		"tag" : "tag(string)",
+                		"tag" : "tag(string ex. "tag1-1,tag1-2,tag2-1")",
                 		"comment" : "comment(nullable)",
                 		"reported_summoner" : "reported summoner name",
                 		"evaluation" : "evaluation",
