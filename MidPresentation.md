@@ -2,21 +2,21 @@
 This is mid presentation plan of team 3.
 
 ## Intro
-1. service description
+1. **service description**
  - Goal and objective of our service.
  - Strength of our service compared to other existing services
-2. Models & Riot api
+2. **Models & Riot api**
  - model structure that we designed
  - Introduce Riot api endpoints that we use
 
 ## Live Demo
 Enable basic website navigation and frontend UI
 However, limit the demo of two cores features to a minimum level: Report and MultiSearch
-1. main page
+1. **main page**
  - Show how user can multi-search in the main page
-2. Multi Search page
+2. **Multi Search page**
  - Explain the result of multi search, especially manner point pentagon diagram
-3. Report page
+3. **Report page**
  - Report authentication procedure
  - Making a report
 
