@@ -3,6 +3,7 @@
 ## Document Revision History
 - 2021-10-30 v1.0 Initial version
 - 2021-11-04 v1.1 Remove match_id field in Report Model
+- 2021-11-10 v1.2 Add tag info
 
 ## System Architecture
 <img width="617" alt="스크린샷 2021-10-28 오후 8 06 19" src="https://user-images.githubusercontent.com/55074514/139247189-aec35830-ea47-4261-9701-13364fe2fc98.png">
@@ -217,5 +218,14 @@ All APIs should be tested completely.
 ### Acceptance & Integrity Testing
 - Integrity Test: Travis CI
 - Acceptance Test: Cucumber
+
+### Tag info
+```
+언행 : [과격한 언행] [비속어 사용]
+게임 폭파 : [고의성 게임 던짐] [탈주/닷지] 
+게임 시작 전 : [대리 게임] [픽 상황 갑질]
+게임 중 : [cs 스틸] [정치] [방관]
+라인 거부 : [라인 스왑]
+```
 
 **Acceptance & Integrity Test will be performed at Sprint 5**
