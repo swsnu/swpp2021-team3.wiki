@@ -1,8 +1,9 @@
-# Team 3 : Troll Detector
+# Team 3 : Gaejosim
 
 ## Document Revision History
 ```
 Rev. 1.0 2021-10-16 - initial version
+Rev. 1.1 2021-11-10 - new service name & minor changes
 ```
 
 ## Backgrounds
@@ -22,13 +23,13 @@ If you want to get some more information about LoL, you can see these videos :
 
 
 ## Project Abstract
-Troll Detector is a search and reporting platform of ill-mannered game players. This service can solve current situations by authentication-based reporting and user report-based Troll search engine. 
+Gaejosim is a search and reporting platform of ill-mannered game players. This service can solve current situations by authentication-based reporting and user report-based Troll search engine. 
 
 Upon successful sign in, user will be able to report troll teammates. User can only write reports on team members who actually played recently in the same team. After proper authentication process, user can grade teammate’s Manner Point and choose tags that could describe the manner of the teammate. 
 
-Without logging in, any person can use a search engine freely. Troll Detector offers two search modes - 'Single Search' and 'Multi Search'. In most cases, LoL players can use our search engine while they meet new team members in game. Multi Search mode will display the search result of all five team members with proper format parsing, while single search only shows the result matched with input summoner name. Similar to other search engines, we will display searched player’s game history data related to assumption of trolls, but in a better visualization way. Unlike other conventional searches, our results also contain Manner Point and tags, which could directly backup user’s decision on troll teammates. By searching teammates on our search engine, users can make a proper decision whether to play a match with current teammates or try to meet other teammates.   
+Without logging in, any person can use a search engine freely. Gaejosim offers two search modes - 'Single Search' and 'Multi Search'. In most cases, LoL players can use our search engine while they meet new team members in game. Multi Search mode will display the search result of all five team members with proper format parsing, while single search only shows the result matched with input summoner name. Similar to other search engines, we will display searched player’s game history data related to assumption of trolls, but in a better visualization way. Unlike other conventional searches, our results also contain Manner Point and tags, which could directly backup user’s decision on troll teammates. By searching teammates on our search engine, users can make a proper decision whether to play a match with current teammates or try to meet other teammates.   
 
-Overall, LoL players could avoid trolls by using a search engine on Troll Detector and could report trolls who present them the uncomfortable game experience. This service will overcome limitation of current trolling prevention actions, furthermore, help to create cleaner game culture.
+Overall, LoL players could avoid trolls by using a search engine on Gaejosim and could report trolls who present them the uncomfortable game experience. This service will overcome limitation of current trolling prevention actions, furthermore, help to create cleaner game culture.
 (260 words)
 
 ## Key Terms
@@ -66,19 +67,19 @@ There are some key terms used in LoL and our service.
 |uemy.cc|O|O|O|△|O|△|X|X|
 |TrollDetector|O|O|O|O|O|O|O|O|
 
-**Three Major Strengths of Troll Detector:**
+**Three Major Strengths of Gaejosim:**
 
 (1) Authentication-based Reporting
 
-Unlike other services Troll Detector only lets users write comments on team members who actually played recently in the same team. By authentication process, comparing to the user's match history of data from Riot api, Troll Detector could prevent intentional abuse and improve reliability of the search result.
+Unlike other services Gaejosim only lets users write comments on team members who actually played recently in the same team. By authentication process, comparing to the user's match history of data from Riot api, Gaejosim could prevent intentional abuse and improve reliability of the search result.
 
 (2) User-report-based Search Engine
 
-By collecting user reports based on the authentication process, Troll Detector could provide qualitative data like Manner Point and tags. Combination of these qualitative data and quantitative data like player’s history game log, users of Troll Detector can get at most directly related information to judge whether their teammate is a troll or not.
+By collecting user reports based on the authentication process, Gaejosim could provide qualitative data like Manner Point and tags. Combination of these qualitative data and quantitative data like player’s history game log, users of Gaejosim can get at most directly related information to judge whether their teammate is a troll or not.
 
 (3) User-friendly Interface
 
-Currently most of the other services focus on offering more data, which leads to messy User Interface. Based on the user interview, Troll Detector enhanced user-friendliness by refining information and visualizing them in better way.
+Currently most of the other services focus on offering more data, which leads to messy User Interface. Based on the user interview, Gaejosim enhanced user-friendliness by refining information and visualizing them in better way.
 
 
 ## User Interface Requirements
@@ -141,7 +142,7 @@ We will prepare required documents, UI/Design, and settings for coding in Sprint
 
 **Feature:** Login
 
-**Actors:** User who has already signed up Troll Detector and wants to report trolls.
+**Actors:** User who has already signed up Gaejosim and wants to report trolls.
 
 **Precondition:** User has already created an account before.
 
