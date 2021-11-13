@@ -1,9 +1,11 @@
 # Design and Planning
 
 ## Document Revision History
-- 2021-10-30 v1.0 Initial version
-- 2021-11-04 v1.1 Remove match_id field in Report Model
-- 2021-11-10 v1.2 Add tag info
+```
+Rev. 1.0 2021-10-30 - Initial version
+Rev. 1.1 2021-11-04 - Remove match_id field in Report Model
+Rev. 1.2 2021-11-10 - Add tag info
+```
 
 ## System Architecture
 <img width="617" alt="스크린샷 2021-10-28 오후 8 06 19" src="https://user-images.githubusercontent.com/55074514/139247189-aec35830-ea47-4261-9701-13364fe2fc98.png">
