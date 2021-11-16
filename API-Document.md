@@ -1,6 +1,7 @@
 ## Document Revision History
 - 2021-10-30 v1.0 Initial version
 - 2021-11-03 v1.1 report authentication : remove unnecessary error handling
+- 2021-11-16 v1.2 change password : add 400 case for incorrect old password
 # API Table
 |Description|API endpoint|GET|POST|PUT|DELETE|
 |:---:|:---:|:---:|:---:|:---:|:---:|
@@ -317,6 +318,13 @@
                 ```json
                 {
                 	"error" : "Please enter password confirm correctly"
+                }
+                ```
+            - Old password is not correct: `400` Bad Request
+                
+                ```json
+                {
+                	"error" : "Please enter old password confirm correctly"
                 }
                 ```
            - Not logged in : `401` Unauthorized
