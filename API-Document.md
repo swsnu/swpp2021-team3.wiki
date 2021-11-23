@@ -2,6 +2,8 @@
 - 2021-10-30 v1.0 Initial version
 - 2021-11-03 v1.1 report authentication : remove unnecessary error handling
 - 2021-11-16 v1.2 change password : add 400 case for incorrect old password
+- 2021-11-23 v1.3 report authentication : add 404 case for No recent game logs
+
 # API Table
 |Description|API endpoint|GET|POST|PUT|DELETE|
 |:---:|:---:|:---:|:---:|:---:|:---:|
@@ -706,6 +708,14 @@
                 	"error" : "User is not logged in."
                 }
                 ```
+            - No Recent game data : `404` Not Found
+                
+                ```json
+                {
+                	"error" : "Data not found - match file not found"
+                }
+                ```
+
                 
    - POST
         - Request
