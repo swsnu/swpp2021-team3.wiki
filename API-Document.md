@@ -3,6 +3,7 @@
 - 2021-11-03 v1.1 report authentication : remove unnecessary error handling
 - 2021-11-16 v1.2 change password : add 400 case for incorrect old password
 - 2021-11-23 v1.3 report authentication : add 404 case for No recent game logs
+- 2021-11-24 v1.4 add `/api/update/summoner/` endpoint
 
 # API Table
 |Description|API endpoint|GET|POST|PUT|DELETE|
@@ -20,6 +21,7 @@
 |[statistics](https://github.com/swsnu/swpp2021-team3/wiki/API-Document#13-statistics---apistatistics)|`/api/statistics/`|O||||
 |[report match authentication](https://github.com/swsnu/swpp2021-team3/wiki/API-Document#10-report-authentication--apireportsauth)|`/api/reports/auth/`|O|O|||
 |[report](https://github.com/swsnu/swpp2021-team3/wiki/API-Document#11-report---apireport)|`/api/reports/`||O|||
+|[update summoner name]()|`/api/update/summoner/`|||O||
 
 # API Details
 
@@ -845,7 +847,7 @@
                 }
                 ```
                 
-        - Response `200` Created
+        - Response `200` OK
             - header
                 
                 ```json
@@ -858,6 +860,57 @@
                 {
                 		"accumulated_reports" : 100,
                                 "today_reports" : 5
+                }
+                ```
+
+### 14. update summoner name  : `/api/update/summoner/`
+   - GET
+        - Request
+            - header
+                
+                ```json
+                {
+                	"X-CSRFToken" : "Token"
+                }
+                ```
+                
+            - body
+                
+                ```json
+                {
+                	"new_summoner_name" : "summoner_name" (string)
+                }
+                ```
+                
+        - Response `200` OK
+            - header
+                
+                ```json
+                
+                ```
+                
+            - body
+                
+                ```json
+                {
+                		"message" : "Successfully update your summoner name."
+                }
+                ```
+        
+        - Error Case        
+            - Incorrect summoner name : `400` Bad Request
+                
+                ```json
+                {
+                	"error" : "This name does not match your current summoner name."
+                }
+                ```
+                
+            - Not logged in : `401` Unauthorized
+                
+                ```json
+                {
+                	"error" : "User is not logged in."
                 }
                 ```
                 
