@@ -5,6 +5,7 @@
 Rev. 1.0 2021-10-30 - Initial version
 Rev. 1.1 2021-11-04 - Remove match_id field in Report Model
 Rev. 1.2 2021-11-10 - Add tag info
+Rev. 1.3 2021-11-24 - Update model diagram
 ```
 
 ## System Architecture
@@ -21,7 +22,7 @@ Rev. 1.2 2021-11-10 - Add tag info
 ***
 # Backend 
 ## Model
-<img width="539" alt="스크린샷 2021-11-04 오후 2 19 42" src="https://user-images.githubusercontent.com/55074514/140262091-1ddbcd2e-3dde-44ae-a8e6-8bb5ec9a4d76.png">
+<img width="650" alt="스크린샷 2021-11-24 오전 9 03 43" src="https://user-images.githubusercontent.com/55074514/143147891-b00a4fbe-5432-434b-8023-31173eee94ce.png">
 
 Above image describes a relation schema diagram for Django models of this service. It also shows the fields of each model. Each arrow indicates foreign key constraints and its relationship between two models.
 
@@ -225,9 +226,9 @@ All APIs should be tested completely.
 ```
 언행 : [과격한 언행] [비속어 사용]
 게임 폭파 : [고의성 게임 던짐] [탈주/닷지] 
-게임 시작 전 : [대리 게임] [픽 상황 갑질]
-게임 중 : [cs 스틸] [정치] [방관]
-라인 거부 : [라인 스왑]
+게임 전 : [대리 게임] [픽 상황 갑질]
+게임 중 : [cs 스틸] [팀킬]
+기타 : [정치] [라인 거부]
 ```
 
 **Acceptance & Integrity Test will be performed at Sprint 5**
