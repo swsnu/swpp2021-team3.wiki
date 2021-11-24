@@ -3,7 +3,7 @@
 - 2021-11-03 v1.1 report authentication : remove unnecessary error handling
 - 2021-11-16 v1.2 change password : add 400 case for incorrect old password
 - 2021-11-23 v1.3 report authentication : add 404 case for No recent game logs
-- 2021-11-24 v1.4 add `/api/update/summoner/` endpoint
+- 2021-11-24 v1.4 update summoner name : add `/api/update/summoner/` endpoint
 
 # API Table
 |Description|API endpoint|GET|POST|PUT|DELETE|
