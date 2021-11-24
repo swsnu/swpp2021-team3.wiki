@@ -4,6 +4,7 @@
 - 2021-11-16 v1.2 change password : add 400 case for incorrect old password
 - 2021-11-23 v1.3 report authentication : add 404 case for No recent game logs
 - 2021-11-24 v1.4 update summoner name : add `/api/update/summoner/` endpoint
+- 2021-11-25 v1.5 GET my received reports : add `/api/my/received_reports/` endpoint & fixed `my page` response format
 
 # API Table
 |Description|API endpoint|GET|POST|PUT|DELETE|
@@ -15,7 +16,8 @@
 |[find password](https://github.com/swsnu/swpp2021-team3/wiki/API-Document#5-find-password--apiforgotpassword)|`/api/forgot/password/`||O|||
 |[change password](https://github.com/swsnu/swpp2021-team3/wiki/API-Document#5-find-password--apiforgotpassword)|`/api/change/password/`|||O||
 |[my page](https://github.com/swsnu/swpp2021-team3/wiki/API-Document#6-my-page--apimemypage)|`/api/me/mypage/`|O||||
-|[my reports](https://github.com/swsnu/swpp2021-team3/wiki/API-Document#7-my-reports--apimereports)|`/api/me/reports/`|O||||
+|[my reports](https://github.com/swsnu/swpp2021-team3/wiki/API-Document#7-my-reports--apimereports)|`/api/my/reports/`|O||||
+|[my received reports](https://github.com/swsnu/swpp2021-team3/wiki/API-Document#7-my-reports--apimereports)|`/api/my/received_reports/`|O||||
 |[report delete](https://github.com/swsnu/swpp2021-team3/wiki/API-Document#8-report-delete--apireportsid)|`/api/reports/:id/`||||O|
 |[search](https://github.com/swsnu/swpp2021-team3/wiki/API-Document#9-search-post--apisearchtype-summoners)|`/api/search/?type={}&?summoners={}`|O||||
 |[statistics](https://github.com/swsnu/swpp2021-team3/wiki/API-Document#13-statistics---apistatistics)|`/api/statistics/`|O||||
@@ -340,7 +342,7 @@
                 ```
                 
             
-### 7. my page : `/api/me/mypage/`
+### 7. my page : `/api/mypage/`
    - GET
         - Request
             - header
@@ -376,23 +378,39 @@
                 		"manner_point" : "manner point (integer)"
                 	},
                 
-                	"reports" : [
-                		{
-                			"id" : "report id (integer)",
-                			"reported_summoner" : "reported summoner name (string)",
-                			"evaluation" : "evaluation score (integer)",
-                			"tag" : "tags (string)",
-                			"comment" : "comment (string)",
-                		},
-                		{
-                			"id" : "report id (integer)",
-                			"reported_summoner" : "reported summoner name (string)",
-                			"evaluation" : "evaluation score (integer)",
-                			"tag" : "tags (string)",
-                			"comment" : "comment (string)",
-                		},
-                        ...
-                	]
+                	"reports" : {
+                		"reports_for_user" : [
+                			{
+                				"id" : "report id (integer)",
+                				"evaluation" : "evaluation score (integer)",
+                				"tag" : "tags (string)",
+                				"comment" : "comment (string)",
+                			},
+                			{
+                				"id" : "report id (integer)",
+                				"evaluation" : "evaluation score (integer)",
+                				"tag" : "tags (string)",
+                				"comment" : "comment (string)",
+                			},
+                        	...
+                		],
+                		"reports_by_user": [
+                			{
+                				"id" : "report id (integer)",
+                				"reported_summoner" : "reported summoner name (string)",
+                				"evaluation" : "evaluation score (integer)",
+                				"tag" : "tags (string)",
+                				"comment" : "comment (string)",
+                			},
+                			{
+                				"id" : "report id (integer)",
+                				"reported_summoner" : "reported summoner name (string)",
+                				"evaluation" : "evaluation score (integer)",
+                				"tag" : "tags (string)",
+                				"comment" : "comment (string)",
+                			},
+                        	...
+                		],
                 }
                 ```
                 
@@ -414,7 +432,7 @@
                 }
                 ```
                 
-### 8. my reports : `/api/me/reports/`
+### 8. my reports : `/api/my/reports/`
    - GET
         - Request
             - header
@@ -913,6 +931,60 @@
                 	"error" : "User is not logged in."
                 }
                 ```
+
+### 15. my received reports : `/api/my/received_reports/`
+   - GET
+        - Request
+            - header
                 
+                ```json
+                {
+                	"X-CSRFToken" : "Token"
+                }
+                ```
+                
+            - body
+                
+                ```json
+                {
+                }
+                ```
+                
+        - Response `200`
+            - header
+                
+                ```json
+                
+                ```
+                
+            - body
+                
+                ```json
+                {
+                	"reports" : [
+                		{
+                			"id" : "report id",
+                			"tag" : "tag",
+                			"comment" : "comment",
+                			"evaluation" : "evaluation",
+                		},
+                        {
+                			"id" : "report id",
+                			"tag" : "tag",
+                			"comment" : "comment",
+                			"evaluation" : "evaluation",
+                		}, ...
+                	]
+                }
+                ```
+                
+        - Error Case
+            - Not logged in : `401` Unauthorized
+                
+                ```json
+                {
+                	"error" : "You need to login before accessing my page"
+                }
+                ```                
       
 
