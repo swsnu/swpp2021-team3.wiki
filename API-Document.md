@@ -5,6 +5,7 @@
 - 2021-11-23 v1.3 report authentication : add 404 case for No recent game logs
 - 2021-11-24 v1.4 update summoner name : add `/api/update/summoner/` endpoint
 - 2021-11-25 v1.5 GET my received reports : add `/api/my/received_reports/` endpoint & fixed `my page` response format
+- 2021-11-25 v1.6 add GET, POST, PUT `reports/:report_id/apology/` & Fix `mypage/`, `my/reports/`, `my/received_reports`, `/home/` response format
 
 # API Table
 |Description|API endpoint|GET|POST|PUT|DELETE|
@@ -17,13 +18,14 @@
 |[change password](https://github.com/swsnu/swpp2021-team3/wiki/API-Document#5-find-password--apiforgotpassword)|`/api/change/password/`|||O||
 |[my page](https://github.com/swsnu/swpp2021-team3/wiki/API-Document#6-my-page--apimemypage)|`/api/mypage/`|O||||
 |[my reports](https://github.com/swsnu/swpp2021-team3/wiki/API-Document#7-my-reports--apimereports)|`/api/my/reports/`|O||||
-|[my received reports](https://github.com/swsnu/swpp2021-team3/wiki/API-Document#7-my-reports--apimereports)|`/api/my/received_reports/`|O||||
+|[my received reports](https://github.com/swsnu/swpp2021-team3/wiki/API-Document/_edit#15-my-received-reports--apimyreceived_reports)|`/api/my/received_reports/`|O||||
 |[report delete](https://github.com/swsnu/swpp2021-team3/wiki/API-Document#8-report-delete--apireportsid)|`/api/reports/:id/`||||O|
 |[search](https://github.com/swsnu/swpp2021-team3/wiki/API-Document#9-search-post--apisearchtype-summoners)|`/api/search/?type={}&?summoners={}`|O||||
 |[statistics](https://github.com/swsnu/swpp2021-team3/wiki/API-Document#13-statistics---apistatistics)|`/api/home/`|O||||
 |[report match authentication](https://github.com/swsnu/swpp2021-team3/wiki/API-Document#10-report-authentication--apireportsauth)|`/api/reports/auth/`|O|O|||
 |[report](https://github.com/swsnu/swpp2021-team3/wiki/API-Document#11-report---apireport)|`/api/reports/`||O|||
 |[update summoner name]()|`/api/update/summoner/`|||O||
+|[apology](https://github.com/swsnu/swpp2021-team3/wiki/API-Document/_edit#15-apology--apireportsreport_idapology)|`/api/apology/`|O|O|O||
 
 # API Details
 
@@ -385,12 +387,14 @@
                 				"evaluation" : "evaluation score (integer)",
                 				"tag" : "tags (string)",
                 				"comment" : "comment (string)",
+                				"apology" : "True or False (bool)",
                 			},
                 			{
                 				"id" : "report id (integer)",
                 				"evaluation" : "evaluation score (integer)",
                 				"tag" : "tags (string)",
                 				"comment" : "comment (string)",
+                				"apology" : "True or False (bool)",
                 			},
                         	...
                 		],
@@ -401,6 +405,7 @@
                 				"evaluation" : "evaluation score (integer)",
                 				"tag" : "tags (string)",
                 				"comment" : "comment (string)",
+                				"apology" : "True or False (bool)",
                 			},
                 			{
                 				"id" : "report id (integer)",
@@ -408,6 +413,7 @@
                 				"evaluation" : "evaluation score (integer)",
                 				"tag" : "tags (string)",
                 				"comment" : "comment (string)",
+                				"apology" : "True or False (bool)",
                 			},
                         	...
                 		],
@@ -468,6 +474,7 @@
                 			"comment" : "comment",
                 			"reported_summoner" : "reported summoner name",
                 			"evaluation" : "evaluation",
+                			"apology" : "True or False (bool)",
                 		},
                         {
                 			"id" : "report id",
@@ -475,6 +482,7 @@
                 			"comment" : "comment",
                 			"reported_summoner" : "reported summoner name",
                 			"evaluation" : "evaluation",
+                			"apology" : "True or False (bool)",
                 		}, ...
                 	]
                 }
@@ -877,7 +885,8 @@
                 ```json
                 {
                 		"accumulated_reports" : 100,
-                                "today_reports" : 5
+                                "today_reports" : 5,
+                                "not_answered_reports" : 2,
                 }
                 ```
 
@@ -967,12 +976,14 @@
                 			"tag" : "tag",
                 			"comment" : "comment",
                 			"evaluation" : "evaluation",
+                			"apology" : "True or False (bool)",
                 		},
                         {
                 			"id" : "report id",
                 			"tag" : "tag",
                 			"comment" : "comment",
                 			"evaluation" : "evaluation",
+                			"apology" : "True or False (bool)",
                 		}, ...
                 	]
                 }
@@ -986,5 +997,202 @@
                 	"error" : "You need to login before accessing my page"
                 }
                 ```                
+
+### 15. Apology : `/api/reports/:report_id/apology/`
+   - GET
+        - Request
+            - header
+                
+                ```json
+                {
+                	"X-CSRFToken" : "Token"
+                }
+                ```
+                
+            - body
+                
+                ```json
+                {
+                }
+                ```
+                
+        - Response `200`
+            - header
+                
+                ```json
+                
+                ```
+                
+            - body
+                
+                ```json
+                {
+                     "id": apology.id,
+                     "content": apology.content,
+                     "is_verified": apology.is_verified,
+                     "report_id": report.id
+                }
+                ```
+                
+        - Error Case
+            - Not logged in : `401` Unauthorized
+                
+                ```json
+                {
+                	"error" : "You need to login before accessing this apology."
+                }
+                ```    
+            - Unauthorized : `401` Unauthorized
+                
+                ```json
+                {
+                	"error" : "You are not allowed to read this apology."
+                }
+                ```            
+            - No Apology Objct : `404` Not Found
+                
+                ```json
+                {
+                	"error" : "This report does not have any apology."
+                }
+                ```  
+            - No Report Object : `404` Not Found
+                
+                ```json
+                {
+                	"error" : "This report does not exist."
+                }
+                ```     
+   - POST
+        - Request
+            - header
+                
+                ```json
+                {
+                	"X-CSRFToken" : "Token"
+                }
+                ```
+                
+            - body
+                
+                ```json
+                {
+                	"content" : "Sorry."
+                }
+                ```
+                
+        - Response `201`
+            - header
+                
+                ```json
+                
+                ```
+                
+            - body
+                
+                ```json
+                {
+                     "id": apology.id,
+                     "content": apology.content,
+                     "is_verified": apology.is_verified,
+                     "report_id": report.id
+                }
+                ```
+                
+        - Error Case
+            - Not logged in : `401` Unauthorized
+                
+                ```json
+                {
+                	"error" : "You need to login before accessing this apology."
+                }
+                ```    
+            - Unauthorized : `401` Unauthorized
+                
+                ```json
+                {
+                	"error" : "You are not allowed to write an apology to this report."
+                }
+                ```            
+            - Already wrote an apology : `400` Bad Request
+                
+                ```json
+                {
+                	"error" : "You already wrote an apology for this report."
+                }
+                ```  
+            - No Report Object : `404` Not Found
+                
+                ```json
+                {
+                	"error" : "This report does not exist."
+                }
+                ```     
+
+   - PUT
+        - Request
+            - header
+                
+                ```json
+                {
+                	"X-CSRFToken" : "Token"
+                }
+                ```
+                
+            - body
+                
+                ```json
+                {
+                	"content" : "Sorry."
+                }
+                ```
+                
+        - Response `200`
+            - header
+                
+                ```json
+                
+                ```
+                
+            - body
+                
+                ```json
+                {
+                     "id": apology.id,
+                     "content": apology.content,
+                     "is_verified": apology.is_verified,
+                     "report_id": report.id
+                }
+                ```
+                
+        - Error Case
+            - Not logged in : `401` Unauthorized
+                
+                ```json
+                {
+                	"error" : "You need to login before accessing this apology."
+                }
+                ```    
+            - Unauthorized : `401` Unauthorized
+                
+                ```json
+                {
+                	"error" : "You are not allowed to write an apology to this report."
+                }
+                ```            
+            - Haven't written an apology : `404` Bad Request
+                
+                ```json
+                {
+                	"error" : "You haven't written an apology for this report."
+                }
+                ```  
+            - No Report Object : `404` Not Found
+                
+                ```json
+                {
+                	"error" : "This report does not exist."
+                }
+                ```   
       
 
