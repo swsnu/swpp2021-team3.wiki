@@ -6,6 +6,7 @@
 - 2021-11-24 v1.4 update summoner name : add `/api/update/summoner/` endpoint
 - 2021-11-25 v1.5 GET my received reports : add `/api/my/received_reports/` endpoint & fixed `my page` response format
 - 2021-11-25 v1.6 add GET, POST, PUT `reports/:report_id/apology/` & Fix `mypage/`, `my/reports/`, `my/received_reports`, `/home/` response format
+- 2021-11-25 v1.7 update 400 cases POST, PUT `reports/:report_id/apology/`
 
 # API Table
 |Description|API endpoint|GET|POST|PUT|DELETE|
@@ -1049,7 +1050,7 @@
                 	"error" : "You are not allowed to read this apology."
                 }
                 ```            
-            - No Apology Objct : `404` Not Found
+            - No Apology Object : `404` Not Found
                 
                 ```json
                 {
@@ -1120,14 +1121,29 @@
                 {
                 	"error" : "You already wrote an apology for this report."
                 }
-                ```  
+                ``` 
+            - No content : `400` Bad Request
+                
+                ```json
+                {
+                	"error" : "내용을 입력해주세요."
+                }
+                ``` 
+            - Insincere apology(ML) : `400` Bad Request
+                
+                ```json
+                {
+                	"error" : "You need to reflect on yourself a little more so that you can submit it. Please rewrite it."
+                }
+                ``` 
             - No Report Object : `404` Not Found
                 
                 ```json
                 {
                 	"error" : "This report does not exist."
                 }
-                ```     
+                ```
+
 
    - PUT
         - Request
@@ -1185,6 +1201,20 @@
                 ```json
                 {
                 	"error" : "You haven't written an apology for this report."
+                }
+                ``` 
+            - No content : `400` Bad Request
+                
+                ```json
+                {
+                	"error" : "내용을 입력해주세요."
+                }
+                ``` 
+            - Insincere apology(ML) : `400` Bad Request
+                
+                ```json
+                {
+                	"error" : "You need to reflect on yourself a little more so that you can submit it. Please rewrite it."
                 }
                 ```  
             - No Report Object : `404` Not Found
