@@ -548,7 +548,7 @@
                 ```
                 
             
-### 10. search post : `/api/search/?type={ }&?summoners={}` 
+### 10. search post : `/api/search/?summoners={}` 
    - parameter
         - type : multi/ single
         - players : (multi) string "player1_name, player2_name, player3_name, player4_name, player5_name" / (single) string "player_name"
