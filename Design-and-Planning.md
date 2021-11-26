@@ -44,19 +44,24 @@ We are going to use **LEAGUE-V4** api to get summoner's detailed information dat
 We can see the detailed information (ex.request and response) in this [page](https://github.com/swsnu/swpp2021-team3/wiki/API-Document).
 |Description|API endpoint|GET|POST|PUT|DELETE|
 |:---:|:---:|:---:|:---:|:---:|:---:|
+|Description|API endpoint|GET|POST|PUT|DELETE|
+|:---:|:---:|:---:|:---:|:---:|:---:|
 |[sign up](https://github.com/swsnu/swpp2021-team3/wiki/API-Document#1-signup-apisignup)|`/api/signup/`||O|||
 |[login](https://github.com/swsnu/swpp2021-team3/wiki/API-Document#2-login--apilogin)|`/api/login/`||O|||
 |[logout](https://github.com/swsnu/swpp2021-team3/wiki/API-Document#3-logout--apilogout)|`/api/logout/`||O|||
 |[find id](https://github.com/swsnu/swpp2021-team3/wiki/API-Document#4-find-id--apiforgotid)|`/api/forgot/id/`||O|||
 |[find password](https://github.com/swsnu/swpp2021-team3/wiki/API-Document#5-find-password--apiforgotpassword)|`/api/forgot/password/`||O|||
 |[change password](https://github.com/swsnu/swpp2021-team3/wiki/API-Document#5-find-password--apiforgotpassword)|`/api/change/password/`|||O||
-|[my page](https://github.com/swsnu/swpp2021-team3/wiki/API-Document#6-my-page--apimemypage)|`/api/me/mypage/`|O||||
-|[my reports](https://github.com/swsnu/swpp2021-team3/wiki/API-Document#7-my-reports--apimereports)|`/api/me/reports/`|O||||
+|[my page](https://github.com/swsnu/swpp2021-team3/wiki/API-Document#6-my-page--apimemypage)|`/api/mypage/`|O||||
+|[my reports](https://github.com/swsnu/swpp2021-team3/wiki/API-Document#7-my-reports--apimereports)|`/api/my/reports/`|O||||
+|[my received reports](https://github.com/swsnu/swpp2021-team3/wiki/API-Document/_edit#15-my-received-reports--apimyreceived_reports)|`/api/my/received_reports/`|O||||
 |[report delete](https://github.com/swsnu/swpp2021-team3/wiki/API-Document#8-report-delete--apireportsid)|`/api/reports/:id/`||||O|
-|[search](https://github.com/swsnu/swpp2021-team3/wiki/API-Document#9-search-post--apisearchtype-summoners)|`/api/search/?type={}&?summoners={}`|O||||
-|[statistics](https://github.com/swsnu/swpp2021-team3/wiki/API-Document#13-statistics---apistatistics)|`/api/statistics/`|O||||
+|[search](https://github.com/swsnu/swpp2021-team3/wiki/API-Document#9-search-post--apisearchtype-summoners)|`/api/search/?summoners={}`|O||||
+|[statistics](https://github.com/swsnu/swpp2021-team3/wiki/API-Document#13-statistics---apistatistics)|`/api/home/`|O||||
 |[report match authentication](https://github.com/swsnu/swpp2021-team3/wiki/API-Document#10-report-authentication--apireportsauth)|`/api/reports/auth/`|O|O|||
 |[report](https://github.com/swsnu/swpp2021-team3/wiki/API-Document#11-report---apireport)|`/api/reports/`||O|||
+|[update summoner name]()|`/api/update/summoner/`|||O||
+|[apology](https://github.com/swsnu/swpp2021-team3/wiki/API-Document/_edit#15-apology--apireportsreport_idapology)|`/api/apology/`|O|O|O||
 
 ## Backend Dependency
 <img width="580" alt="스크린샷 2021-10-28 오후 9 33 56" src="https://user-images.githubusercontent.com/55074514/139255984-ce0f8302-3fe6-4aa7-9b90-6976a2979a92.png">
