@@ -6,6 +6,7 @@ Rev. 1.0 2021-10-30 - Initial version
 Rev. 1.1 2021-11-04 - Remove match_id field in Report Model
 Rev. 1.2 2021-11-10 - Add tag info
 Rev. 1.3 2021-11-24 - Update model diagram
+Rev. 1.4 2021-11-26 - Update ui design
 ```
 
 ## System Architecture
