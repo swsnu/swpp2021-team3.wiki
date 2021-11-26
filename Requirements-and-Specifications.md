@@ -4,6 +4,7 @@
 ```
 Rev. 1.0 2021-10-16 - initial version
 Rev. 1.1 2021-11-10 - new service name & minor changes
+Rev. 1.2 2021-11-26 - add apology feature
 ```
 
 ## Backgrounds
@@ -27,7 +28,7 @@ Gaejosim is a search and reporting platform of ill-mannered game players. This s
 
 Upon successful sign in, user will be able to report troll teammates. User can only write reports on team members who actually played recently in the same team. After proper authentication process, user can grade teammate’s Manner Point and choose tags that could describe the manner of the teammate. 
 
-Without logging in, any person can use a search engine freely. Gaejosim offers two search modes - 'Single Search' and 'Multi Search'. In most cases, LoL players can use our search engine while they meet new team members in game. Multi Search mode will display the search result of all five team members with proper format parsing, while single search only shows the result matched with input summoner name. Similar to other search engines, we will display searched player’s game history data related to assumption of trolls, but in a better visualization way. Unlike other conventional searches, our results also contain Manner Point and tags, which could directly backup user’s decision on troll teammates. By searching teammates on our search engine, users can make a proper decision whether to play a match with current teammates or try to meet other teammates.   
+Without logging in, any person can use a search engine freely. Gaejosim offers search 'Multi Search'. In most cases, LoL players can use our search engine while they meet new team members in game. Multi Search mode will display the search result of all five team members with proper format parsing. Similar to other search engines, we will display searched player’s game history data related to assumption of trolls, but in a better visualization way. Unlike other conventional searches, our results also contain Manner Point and tags, which could directly backup user’s decision on troll teammates. By searching teammates on our search engine, users can make a proper decision whether to play a match with current teammates or try to meet other teammates.   
 
 Overall, LoL players could avoid trolls by using a search engine on Gaejosim and could report trolls who present them the uncomfortable game experience. This service will overcome limitation of current trolling prevention actions, furthermore, help to create cleaner game culture.
 (260 words)
@@ -41,7 +42,6 @@ There are some key terms used in LoL and our service.
 |position|포지션|Five parts of each team. Each position takes charge of each part of the map. There are Top Laner, Jungler, Mid Laner, Bot Laner, and Support.|
 |tier|티어|The hierarchy of the score of the summoner that fluctuates with each victory/defeat.|
 |queue|큐|Waiting until 10 summoners for each position with the similar tier gather.|
-|single search|단일검색|Search for the information of one summoner.|
 |multi search|멀티검색|Search for the information of the four summoners who become on the same team.|
 |match|매치|A unit of the game. In each match, user is allocated in a new team with other summoners|
 |troll|트롤|Ill-mannered game player who post inflammatory and digressive messages or disturb gaming intentionally|
@@ -95,7 +95,7 @@ We will prepare required documents, UI/Design, and settings for coding in Sprint
 |3|[Find User Info](https://github.com/swsnu/swpp2021-team3/wiki/Requirements-and-Specifications#user-story-3)|3|
 |4|[My Page](https://github.com/swsnu/swpp2021-team3/wiki/Requirements-and-Specifications#user-story-4--mypage)|5|
 |5|[Main Page](https://github.com/swsnu/swpp2021-team3/wiki/Requirements-and-Specifications#user-story-5-search-page-main)|5|
-|6|[Single Search](https://github.com/swsnu/swpp2021-team3/wiki/Requirements-and-Specifications#user-story-6)|3|
+|6|[Apology](https://github.com/swsnu/swpp2021-team3/wiki/Requirements-and-Specifications#user-story-6)|3|
 |7|[Multi Search](https://github.com/swsnu/swpp2021-team3/wiki/Requirements-and-Specifications#user-story-7)|4|
 |8|[Reporting](https://github.com/swsnu/swpp2021-team3/wiki/Requirements-and-Specifications#user-story-8)|4|
 
@@ -328,44 +328,28 @@ We will prepare required documents, UI/Design, and settings for coding in Sprint
 
 ***
 
-### User Story 6 : Single Search Result
+### User Story 6 : Apology
 
-**Feature:** Single Search result
+**Feature:** Apology
 
-**Actors:** User who wants to get the information of a summoner
+**Actors:** User who received a report
 
-**Precondition:** User knows the name of summoner that the user wants to search
+**Precondition:** User who received a report
 
 **Trigger:** 
-* User selects `Single Search`, enters a name of the summoner, and clicks the `search` button or hits the enter key at the Main page.
-* User clicks a username at the Multi Search Result page
-* User clicks a report log at the My page.
+* User goes to Mypage.
+* In Mypage, user can see the list of reports that she or he received.
 
 **Scenario** 
-> 1-1. User selects `Single Search` at the toggle bar,  enters the name of a summoner at the search box, and clicks the `search` button or hits the enter key.
->
-> 1-2. User clicks the name of summoner at the list of multi-search search results.
-> 
-> 1-3. User clicks a report log at the My page.
->
-> 2. User can look over the information of the summoner.
->    * Tier
->    * Manner Point
->    * The number of reports
->    * User capabilities summary
->    * User game records 
->      * Victory / Defeat
->      * Kill score
->      * K/D/A
->      * Item list
->
-> 3. User can single-search again at this page.
+> 1. User goes to My page, and see the list of reports that she or he received.
+> 2. User want to increase his manner point, so decides to write an apology to reporting summoner.
+> 3. User writes an apology. If the apology is substantial as ML feature judged, it is sent to reporting summoner and his mannerpoint will be recovered.
 
 **Exceptions** 
-> * If user enters the name of the summoner who does not exist, the user gets the error message, _Summoner does not exist._
+> * If the apology has lack of content, ML feature will not allow to submit it.
 
 **Acceptance Test**
-> * When user enters the name of the summoner, the user can view the sound information of the summoner.
+> * When user writes an apology with substantial content, the apology will be sent to reporting summoner and reported user's mannerpoint will be recovered.
 
 ***
 
