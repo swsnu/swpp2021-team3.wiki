@@ -71,6 +71,9 @@ We can see the detailed information (ex.request and response) in this [page](htt
 ## UI Requirements
 ![wireframe-swpp-3](https://user-images.githubusercontent.com/23206392/139385113-ee9189f7-a3c5-4823-ba4f-fa353a48930b.jpg)
 
+## UI Design
+![final](https://user-images.githubusercontent.com/23206392/143526671-d04c6b02-563c-4c2e-8ff7-dab2094984fa.png)
+
 ## Front Components
 ### Pages
 <img width="1134" alt="Screen Shot 2021-10-29 at 3 32 18 PM" src="https://user-images.githubusercontent.com/23206392/139387153-e9e376c4-1582-4c31-baaa-91f4a97d55fa.png">
