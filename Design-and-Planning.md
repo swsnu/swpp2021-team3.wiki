@@ -6,11 +6,11 @@ Rev. 1.0 2021-10-30 - Initial version
 Rev. 1.1 2021-11-04 - Remove match_id field in Report Model
 Rev. 1.2 2021-11-10 - Add tag info
 Rev. 1.3 2021-11-24 - Update model diagram
-Rev. 1.4 2021-11-26 - Update ui design
+Rev. 1.4 2021-11-26 - Update UI design, system architecture, backend dependency, axios design
 ```
 
 ## System Architecture
-<img width="617" alt="스크린샷 2021-10-28 오후 8 06 19" src="https://user-images.githubusercontent.com/55074514/139247189-aec35830-ea47-4261-9701-13364fe2fc98.png">
+<img width="617" alt="스크린샷 2021-11-26 오후 1 33 37" src="https://user-images.githubusercontent.com/55074514/143527372-e2c13385-d10f-47ca-8872-557a8340df72.png">
 <img width="617" alt="스크린샷 2021-10-28 오후 8 06 19" src="https://user-images.githubusercontent.com/55074550/139251704-2313b5d5-914f-4180-8618-5051b7bdaa57.jpeg">
 
 - Frontend
@@ -65,7 +65,7 @@ We can see the detailed information (ex.request and response) in this [page](htt
 |[apology](https://github.com/swsnu/swpp2021-team3/wiki/API-Document/_edit#15-apology--apireportsreport_idapology)|`/api/apology/`|O|O|O||
 
 ## Backend Dependency
-<img width="580" alt="스크린샷 2021-10-28 오후 9 33 56" src="https://user-images.githubusercontent.com/55074514/139255984-ce0f8302-3fe6-4aa7-9b90-6976a2979a92.png">
+<img width="580" alt="스크린샷 2021-11-26 오후 1 32 48" src="https://user-images.githubusercontent.com/55074514/143527368-1dc621da-1b34-490d-b42b-2f461701bcd1.png">
 
 ***
 # Frontend 
@@ -171,7 +171,7 @@ _[Report Related]_
 |MannerPoint|evaluateMannerPoint()|Set a manner point value by clicking some point of a graph
 
 ### Axios Design
-<img width="680" alt="스크린샷 2021-10-28 오후 8 52 45" src="https://user-images.githubusercontent.com/55074514/139250552-9fbb5ff1-39ca-4451-a928-543c7b162a78.png">
+<img width="680" alt="스크린샷 2021-11-26 오후 1 28 07" src="https://user-images.githubusercontent.com/55074514/143527363-ad3da71d-7c32-44c8-8b1c-93e15d3d82fc.png">
 
 # Implementation Plan
 ## Feature-task difficulties & sprint
