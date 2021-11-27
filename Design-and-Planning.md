@@ -7,11 +7,13 @@ Rev. 1.1 2021-11-04 - Remove match_id field in Report Model
 Rev. 1.2 2021-11-10 - Add tag info
 Rev. 1.3 2021-11-24 - Update model diagram
 Rev. 1.4 2021-11-26 - Update UI design, system architecture, backend dependency, axios design
+Rev. 1.5 2021-11-27 - Update Frontend Pages, Components, reducer design 
 ```
 
 ## System Architecture
 <img width="617" alt="스크린샷 2021-11-26 오후 1 33 37" src="https://user-images.githubusercontent.com/55074514/143527372-e2c13385-d10f-47ca-8872-557a8340df72.png">
 <img width="617" alt="스크린샷 2021-10-28 오후 8 06 19" src="https://user-images.githubusercontent.com/55074550/139251704-2313b5d5-914f-4180-8618-5051b7bdaa57.jpeg">
+
 
 - Frontend
     - Frontend Library: React.js
@@ -65,7 +67,8 @@ We can see the detailed information (ex.request and response) in this [page](htt
 |[apology](https://github.com/swsnu/swpp2021-team3/wiki/API-Document/_edit#15-apology--apireportsreport_idapology)|`/api/apology/`|O|O|O||
 
 ## Backend Dependency
-<img width="580" alt="스크린샷 2021-11-26 오후 1 32 48" src="https://user-images.githubusercontent.com/55074514/143527368-1dc621da-1b34-490d-b42b-2f461701bcd1.png">
+<img width="498" alt="Pages_v2" src="https://user-images.githubusercontent.com/48196721/143673194-9783e879-1f10-4b22-bda5-dd5f3b32df66.png">
+
 
 ***
 # Frontend 
@@ -80,7 +83,8 @@ We can see the detailed information (ex.request and response) in this [page](htt
 <img width="1134" alt="Screen Shot 2021-10-29 at 3 32 18 PM" src="https://user-images.githubusercontent.com/23206392/139387153-e9e376c4-1582-4c31-baaa-91f4a97d55fa.png">
 
 ### Components
-<img width="1181" alt="Screen Shot 2021-10-29 at 3 31 50 PM" src="https://user-images.githubusercontent.com/23206392/139387082-52888625-cc03-41bc-85bb-212af804f145.png">
+<img width="619" alt="Component_v2" src="https://user-images.githubusercontent.com/48196721/143673162-ba3b6be8-5e63-4cde-984e-1b66dc79cf8a.png">
+
 
 ### Frontend Description
 All pages excluding _[Authorization Related]_ pages described below include Header which includes logo image and text of Gaejosim, `My Page` button and `Login` out button by default.
@@ -149,26 +153,13 @@ _[Report Related]_
 |Reducer|State|Description|
 |:-----:|:-----:|:-----:|
 |User|user|Contains user information|
-|Report|receivedReports|arrays of all recieved reports @ My Page
-||writtingReport|currently writing report @ Report Page
-|MannerPoint|initialMannerPoint|MannerPoint not evaluated by anyone @ Single Search Page, Multi Search Page|
-||AccumulatedMannerPoint|Manner Point value @Single Search Result Page, Multi Search Page|
-
 
 ### Actions of Reducer
 | Reducer | Action | Function |
 | :------------- |:-------------:|:-------------:|
 | User | login({id, password}) |Send id/password, and receive current user profile|
-| | logout() |Logout current user|
-||createUser({ id, email, summonerID, password, passwordCheck})|Post information(id, email, summoner, password) of a new registered user to backend DB
-||checkPassword({password, passwordCheck})|Check identity of 'password' and 'passwordCheck'
-||findUserID(email)|Check if the email of the user exists in backend DB, and if exists, fetch the corresponding user with email
-||findUserPassword({email, id})|Check the existence of user matching with given email and id, if exists, fetch the corresponding user
-|Report|getReports()|get a report list
-||createReport()|Create a report
-||deleteReport()|Delete selected report
-||cancelReport()|Cancel submission of a report
-|MannerPoint|evaluateMannerPoint()|Set a manner point value by clicking some point of a graph
+|| signin() |Sign in user|
+|| signout() |Sign out user|
 
 ### Axios Design
 <img width="680" alt="스크린샷 2021-11-26 오후 1 28 07" src="https://user-images.githubusercontent.com/55074514/143527363-ad3da71d-7c32-44c8-8b1c-93e15d3d82fc.png">
