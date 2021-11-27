@@ -7,7 +7,7 @@ Rev. 1.1 2021-11-04 - Remove match_id field in Report Model
 Rev. 1.2 2021-11-10 - Add tag info
 Rev. 1.3 2021-11-24 - Update model diagram
 Rev. 1.4 2021-11-26 - Update UI design, system architecture, backend dependency, axios design
-Rev. 1.5 2021-11-27 - Update Frontend Pages, Components, reducer design 
+Rev. 1.5 2021-11-27 - Update Frontend Pages, Components, Reducer design and Description of pages
 ```
 
 ## System Architecture
@@ -47,8 +47,6 @@ We are going to use **LEAGUE-V4** api to get summoner's detailed information dat
 We can see the detailed information (ex.request and response) in this [page](https://github.com/swsnu/swpp2021-team3/wiki/API-Document).
 |Description|API endpoint|GET|POST|PUT|DELETE|
 |:---:|:---:|:---:|:---:|:---:|:---:|
-|Description|API endpoint|GET|POST|PUT|DELETE|
-|:---:|:---:|:---:|:---:|:---:|:---:|
 |[sign up](https://github.com/swsnu/swpp2021-team3/wiki/API-Document#1-signup-apisignup)|`/api/signup/`||O|||
 |[login](https://github.com/swsnu/swpp2021-team3/wiki/API-Document#2-login--apilogin)|`/api/login/`||O|||
 |[logout](https://github.com/swsnu/swpp2021-team3/wiki/API-Document#3-logout--apilogout)|`/api/logout/`||O|||
@@ -67,7 +65,7 @@ We can see the detailed information (ex.request and response) in this [page](htt
 |[apology](https://github.com/swsnu/swpp2021-team3/wiki/API-Document/_edit#15-apology--apireportsreport_idapology)|`/api/apology/`|O|O|O||
 
 ## Backend Dependency
-<img width="498" alt="Pages_v2" src="https://user-images.githubusercontent.com/48196721/143673194-9783e879-1f10-4b22-bda5-dd5f3b32df66.png">
+<img width="580" alt="스크린샷 2021-11-26 오후 1 32 48" src="https://user-images.githubusercontent.com/55074514/143527368-1dc621da-1b34-490d-b42b-2f461701bcd1.png">
 
 
 ***
@@ -80,7 +78,7 @@ We can see the detailed information (ex.request and response) in this [page](htt
 
 ## Front Components
 ### Pages
-<img width="1134" alt="Screen Shot 2021-10-29 at 3 32 18 PM" src="https://user-images.githubusercontent.com/23206392/139387153-e9e376c4-1582-4c31-baaa-91f4a97d55fa.png">
+<img width="498" alt="Pages_v2" src="https://user-images.githubusercontent.com/48196721/143673194-9783e879-1f10-4b22-bda5-dd5f3b32df66.png">
 
 ### Components
 <img width="619" alt="Component_v2" src="https://user-images.githubusercontent.com/48196721/143673162-ba3b6be8-5e63-4cde-984e-1b66dc79cf8a.png">
@@ -89,8 +87,8 @@ We can see the detailed information (ex.request and response) in this [page](htt
 ### Frontend Description
 All pages excluding _[Authorization Related]_ pages described below include Header which includes logo image and text of Gaejosim, `My Page` button and `Login` out button by default.
 
-_[Authorization Related]_
-1. Login Page
+_[User Related]_
+1. Sign in Page
 * Let a user login with his/her own account.
 * If the user clicks the `Sign up` button, redirect to the Sign Up Page.
 * If the user clicks the `Find User Info` button, redirects to the Find User Info Page.
@@ -102,20 +100,20 @@ _[Authorization Related]_
 * If the user fills following inputs appropriately and clicks `Sign up` button, redirect to the Login Page.
 
 3. Find User Info Page
-* Let user find userID information with his/her own email
-* Let user find userPassword with his/her own email and userID
+* Let user find userID information with his/her own email.
+* Let user find userPassword with his/her own email and userID.
 * If the user clicks the `Find ID` button, and inputs his/her email then server sends email to the user with corresponding userID.
 * If the user clicks the `Find Password` button, and inputs his/her email and userID then server sends email to the user with corresponding user password.
 
+4. Change Password Page
+* Let user change his/her own password.
+* If the user clicks the `Change` button, user password change to new Password.
+
 _[Search Related]_
 
-4. Search Page
+5. Search Page
 * User can search without login.
 * Let user search other LOL users by writing down summonerID and clicking `Search` button on the searchBar. \<SearchBar/>
-
-5. Single Search Result Page
-* Let user search other LOL users by writing down summonerID and clicking `Search` button on the searchBar. \<SearchBar/>
-* Show summoner information that the user searched for. Summoner information contains 'summonerName', 'tier', 'mannerPoint', \<TagView/> and 'recentGameHistory'. \<CommonSearch/>
 
 6. Multi Search Result Page
 * Let user search other LOL users by writing down summonerID and clicking `Search` button on the searchBar. \<SearchBar/>
@@ -129,7 +127,7 @@ _[Report Related]_
 * If user write down summonerID by himself/herself then user have to click `Authentication` button.
 * When authenticated, then user can clicks `Next` Button, redirects to Report Page.
 
-8. Report Page
+8. Report Action Page
 * Let user evaluate selected summoner's manner point.
 * Let user pick tags that describe selected summoner's behavior. \<Tags/>
 (tags example - #abusing #dodging #intentionally_ruining_the_game #cursing #throwing)
@@ -137,17 +135,29 @@ _[Report Related]_
 * If user clicks `Submit` button, save report to server and redirects to My Page.
 * If user clicks `Cancel` button, redirects to Search Page.
 
+_[Apology Related]_
+
 9. My Page
 * Only login user can access My Page.
-* Show all user related information such as 'summonerName', 'email', 'userName', 'MannerPoint'. \<UserInfo/>
-* Show all reports the user wrote. \<ReportList/>
-* Let user delete written reports by clicking `Delete` button.
-* If user clicks `Detail` button, redirects to My Reports Page.
+* Show all user related information such as 'summonerName', 'email', 'userName', 'MannerPoint'. 
+* Show reports the user wrote and the user received. 
 
-10. My Reports Page
-* Show all reports that user wrote. \<ReportList/>
+10. Reporting Log List Page
+* Show all reports that user wrote. <ReportingLogList/>
 * Let user delete written reports by clicking `Delete` button.
+* Let user check written apologies related to report by clicking `Check` button.
 
+11. Reported Log List Page
+* Show all reports that user received. <ReportedLogList/>
+* Let user write down apology for recived reports by clicking `Write` button.
+
+12. Write Apology Page
+* Let user write down own apology to his/her received report.
+* By clicking `Submit` button, user can check the validity of written apology.
+
+13. Check Apology Page
+* Let user check received apology that he/she reported before.
+* By clicking `Confirm` button, user can redirect to My Page.
 
 ### States of Reducer
 |Reducer|State|Description|
@@ -157,8 +167,7 @@ _[Report Related]_
 ### Actions of Reducer
 | Reducer | Action | Function |
 | :------------- |:-------------:|:-------------:|
-| User | login({id, password}) |Send id/password, and receive current user profile|
-|| signin() |Sign in user|
+| User| signin() |Sign in user|
 || signout() |Sign out user|
 
 ### Axios Design
