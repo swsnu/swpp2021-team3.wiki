@@ -855,7 +855,7 @@
                 }
                 ```
 
-### 13. statistics  : `/api/statistics/`
+### 13. statistics  : `/api/home/`
    - GET
         - Request
             - header
