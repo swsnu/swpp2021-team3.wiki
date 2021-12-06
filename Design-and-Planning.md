@@ -8,6 +8,7 @@ Rev. 1.2 2021-11-10 - Add tag info
 Rev. 1.3 2021-11-24 - Update model diagram
 Rev. 1.4 2021-11-26 - Update UI design, system architecture, backend dependency, axios design
 Rev. 1.5 2021-11-27 - Update Frontend Pages, Components, Reducer design and Description of pages
+Rev. 1.6 2021-12-06 - Update Implementation plan
 ```
 
 ## System Architecture
@@ -178,40 +179,38 @@ _[Apology Related]_
 |Page|Feature|Tasks|Priority|Time(days)|Sprint|Assignees|etc|
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 |User|sign up|`POST` signup|medium|1|3|미승||
-|||Render `Signup` Page|medium|1|4|우진||
-|||Redirect to `Login` Page|medium|1|4|우진||
 ||Login|`POST` login|medium|1|3|윤수||
-|||Render `Login` Page|medium|1|4|우진||
-|||Redirect to `Search` page|medium|1|4|우진||
+|||`Signup` Page|medium|1|4|은채||
+|||`Signin` Page|medium|1|4|은채||
+|||`Header` Container|medium|1|4|은채||
+|||User Reducer|medium|1|4|은채||
 ||Find user info|Find user Id|medium|1|3|미승||
-|||Render Find User Info Page|medium|1|4|우진||
 |||SMTP setting|hard|1|3|미승||
 |||Find user password|medium|1|3|미승||
+|||`Find user info` Page|medium|1|4|은채||
 |||Change user password|medium|1|3|미승||
-|||Redirect to `Login` page|medium|1|4|우진||
+|||`Change user password` Page|medium|1|4|은채||
 ||MyPage|Get User Info|medium|1|4|미승||
 |||Get my reports|medium|1|4|미승||
-|||Render `MyPage` Page|medium|1|4|은채||
+|||`MyPage` Page|medium|1|4|우진||
 |Search|Single search result|Get Summoner Info|medium|3|4|미승||
 |||Get User Recent Match Logs|hard|3|4|미승||
 |||Logs Pagination|hard|3|4|미승||
 |||Get Summoner Manner Info|medium|3|4|미승||
-|||Render `Single Search` Page|medium|3|4|은채||
 ||Multi search result|Get Each User's User Info|high|2|4|윤수||
 |||Get Each User's match logs|high|2|4|윤수||
 |||Get Each User's Manner Info|high|2|4|윤수||
-|||Render `Multi Search` Page|high|2|3|은채||
+|||`Search` Page|high|2|3|은채||
+|||`Multi Search Result` Page|high|2|3|은채||
 |Report|Make a report|`POST`report|high|2|3|윤수||
 |||Update Manner Statistics|high|2|3|윤수||
-|||Redirect to `My Report` Page|high|2|4|은채||
-|||Render `Report` Page|medium|1|4|은채||
+|||`Statistics` Component|medium|1|4|은채||
 ||report match authentication|Get Recent Team players|medium|1|3|미승||
 |||Autenticate the report|medium|1|3|미승||
-|||Render `Report Authentication` Page|medium|1|3|우진||
-|||Redirect to `Report` Page|high|2|3|우진||
+|||`Report Auth` Page|medium|1|3|은채||
+|||`Report Action` Page|medium|1|3|은채||
 ||my reports|Get My Report|medium|1|4|윤수||
 |||My Report Logs Pagination|medium|1|4|윤수||
-|||Render `My Reports` Page|medium|1|4|은채||
 |||UX Design and CSS|medium|20|3,4|우진||
 
 ## Testing Plan
